@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T22:06+00:00",
+  "lastUpdated": "2026-12-01T03:58+00:00",
   "sourceStrength": "Medium",
   "freshness": "Curated list + daily public signals",
   "whatChanged": "Curated competitor list retained; public news signals refreshed from Google News RSS.",
@@ -18,7 +18,7 @@
       "googleNews": "https://news.google.com/search?q=Packaging%20Corporation%20of%20America",
       "search": "https://www.google.com/search?q=Packaging%20Corporation%20of%20America%20California",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
           {
             "title": "Packaging Corporation of America: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
@@ -27,16 +27,16 @@
             "publishedAt": "2026-11-01T07:00+00:00"
           },
           {
-            "title": "Are Wall Street Analysts Bullish on Packaging Corporation of America Stock? - Barchart.com",
-            "source": "Barchart.com",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUhJSHdfbDlENjB5QjhyVnhqVjhFeFpOQ3JwWGlUMUUyZ011Q0Zjb3BmeTZQWm50Uno4MDhFN200ZEpqMEZGWWJaa0NwbzBQRDlDYWtpdjNHclh1MkFIRU9ydTJNX19TNW1jVVpwdXVDZF92Mm1pdE9GTzNLSGpCdUN1ZkhVNHh4Q0Fnczh0VzMwZnljc0pJVngwZjRHTk5qYXN5d0dnOFlQcVlGejVSNzRrYzBzVkRMdUE?oc=5",
-            "publishedAt": "2026-11-26T10:52+00:00"
+            "title": "Packaging Corp. of America (PKG) Q2 2026 Earnings Call Transcript - Fortune",
+            "source": "Fortune",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tTl9zbjB6eVRRaUp5dzRjMTZHVlJYQVJrNW44N0hqZTFSM29QM0gzbjBHbXpIQ29FN0dYT0M3QnRHYkk5ZkdhZTd1OUprY2xoOTExYWZEMzc0cWZTeGV5RkZZYjdKVHdCZEhteF9YQzhGUktjNG0wQTY5QQ?oc=5",
+            "publishedAt": "2026-11-27T02:41+00:00"
           },
           {
-            "title": "DOJ subpoenas Smurfit Westrock, IP, PCA, Cascades over containerboard pricing - Packaging Dive",
+            "title": "PCA, Supremex announced cuts in October - Packaging Dive",
             "source": "Packaging Dive",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzY2TGxQM0xJMnljbUk4aVBmX2pTS1pvc1B3cndoUTZZYXBBT2o1ZloxaWVWcV84aURDYnVkMG9Zdl80RUp4emZheFFuc2UyN0dkcjlQd2FUS3hrNHNjN0FCM0JOYnh3R052T0s5Xy16dnZwMk9KV0ptTWJKZUljUnVfOEc3TzJBRWxKbzBiMmgxbHV0VVBKN0FtZEdyUVZYM3Mw?oc=5",
-            "publishedAt": "2026-11-04T08:00+00:00"
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNU0xcjdXS1pJTVlncExBNEllenpJaHU3T3JVODBEYUhGd1NfbkZ3Y2Fsem9KUEg3aTNuZzZxTFVidUJkYWc1Z1UzZWxONThYUUJEaWdGenpEQ1IyaVpvNG1lcnVWcVM1dkJtbDhsTTV4cWducmxDd2d0akpEZXp1YWQ1ZklreTdHb1hjVkN0WnFyUkswZE5EYm1iYUNia21S?oc=5",
+            "publishedAt": "2026-11-06T08:00+00:00"
           }
         ],
         "hiring": [
@@ -57,16 +57,16 @@
             "publishedAt": "2026-11-01T07:00+00:00"
           },
           {
-            "title": "Are Wall Street Analysts Bullish on Packaging Corporation of America Stock? - Barchart.com",
-            "source": "Barchart.com",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUhJSHdfbDlENjB5QjhyVnhqVjhFeFpOQ3JwWGlUMUUyZ011Q0Zjb3BmeTZQWm50Uno4MDhFN200ZEpqMEZGWWJaa0NwbzBQRDlDYWtpdjNHclh1MkFIRU9ydTJNX19TNW1jVVpwdXVDZF92Mm1pdE9GTzNLSGpCdUN1ZkhVNHh4Q0Fnczh0VzMwZnljc0pJVngwZjRHTk5qYXN5d0dnOFlQcVlGejVSNzRrYzBzVkRMdUE?oc=5",
-            "publishedAt": "2026-11-26T10:52+00:00"
+            "title": "Packaging Corp. of America (PKG) Q2 2026 Earnings Call Transcript - Fortune",
+            "source": "Fortune",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tTl9zbjB6eVRRaUp5dzRjMTZHVlJYQVJrNW44N0hqZTFSM29QM0gzbjBHbXpIQ29FN0dYT0M3QnRHYkk5ZkdhZTd1OUprY2xoOTExYWZEMzc0cWZTeGV5RkZZYjdKVHdCZEhteF9YQzhGUktjNG0wQTY5QQ?oc=5",
+            "publishedAt": "2026-11-27T02:41+00:00"
           },
           {
-            "title": "DOJ subpoenas Smurfit Westrock, IP, PCA, Cascades over containerboard pricing - Packaging Dive",
+            "title": "PCA, Supremex announced cuts in October - Packaging Dive",
             "source": "Packaging Dive",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzY2TGxQM0xJMnljbUk4aVBmX2pTS1pvc1B3cndoUTZZYXBBT2o1ZloxaWVWcV84aURDYnVkMG9Zdl80RUp4emZheFFuc2UyN0dkcjlQd2FUS3hrNHNjN0FCM0JOYnh3R052T0s5Xy16dnZwMk9KV0ptTWJKZUljUnVfOEc3TzJBRWxKbzBiMmgxbHV0VVBKN0FtZEdyUVZYM3Mw?oc=5",
-            "publishedAt": "2026-11-04T08:00+00:00"
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNU0xcjdXS1pJTVlncExBNEllenpJaHU3T3JVODBEYUhGd1NfbkZ3Y2Fsem9KUEg3aTNuZzZxTFVidUJkYWc1Z1UzZWxONThYUUJEaWdGenpEQ1IyaVpvNG1lcnVWcVM1dkJtbDhsTTV4cWducmxDd2d0akpEZXp1YWQ1ZklreTdHb1hjVkN0WnFyUkswZE5EYm1iYUNia21S?oc=5",
+            "publishedAt": "2026-11-06T08:00+00:00"
           }
         ],
         "query": "\"Packaging Corporation of America\" packaging OR corrugated OR distribution when:30d",
@@ -83,13 +83,13 @@
       "googleNews": "https://news.google.com/search?q=Veritiv",
       "search": "https://www.google.com/search?q=Veritiv%20California%20packaging",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
           {
-            "title": "Silver Point Leads $130 Million Financing Supporting the Acquisition of Hoover CS by The Riverside Company - Yahoo Finance",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTlRT1JMbzdCUFJITkRhSk9kaEV1ZWlNSGpNWjBiWTY2UWZfdi1NZEJVd0NoSExZZ1o3dXB4dzBTN3cxVEdXMHh1YVJKbUZ2YnFaaEtMNDJRQ2xGaUMtNTdLMDdRXzlrcnF5Mm1hNlNtUUxOdDVnaUZnbXRfTkU4UmJ5UjJialgxemVlamxEYVpTU0FVdWN4X3oyRQ?oc=5",
-            "publishedAt": "2026-11-10T08:00+00:00"
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
           },
           {
             "title": "Richard Alexander Obituary November 12, 2026 - Goldsteins Funeral",
@@ -115,18 +115,18 @@
         ],
         "moves": [
           {
-            "title": "Silver Point Leads $130 Million Financing Supporting the Acquisition of Hoover CS by The Riverside Company - Yahoo Finance",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTlRT1JMbzdCUFJITkRhSk9kaEV1ZWlNSGpNWjBiWTY2UWZfdi1NZEJVd0NoSExZZ1o3dXB4dzBTN3cxVEdXMHh1YVJKbUZ2YnFaaEtMNDJRQ2xGaUMtNTdLMDdRXzlrcnF5Mm1hNlNtUUxOdDVnaUZnbXRfTkU4UmJ5UjJialgxemVlamxEYVpTU0FVdWN4X3oyRQ?oc=5",
-            "publishedAt": "2026-11-10T08:00+00:00"
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
           }
         ],
         "items": [
           {
-            "title": "Silver Point Leads $130 Million Financing Supporting the Acquisition of Hoover CS by The Riverside Company - Yahoo Finance",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTlRT1JMbzdCUFJITkRhSk9kaEV1ZWlNSGpNWjBiWTY2UWZfdi1NZEJVd0NoSExZZ1o3dXB4dzBTN3cxVEdXMHh1YVJKbUZ2YnFaaEtMNDJRQ2xGaUMtNTdLMDdRXzlrcnF5Mm1hNlNtUUxOdDVnaUZnbXRfTkU4UmJ5UjJialgxemVlamxEYVpTU0FVdWN4X3oyRQ?oc=5",
-            "publishedAt": "2026-11-10T08:00+00:00"
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
           },
           {
             "title": "Richard Alexander Obituary November 12, 2026 - Goldsteins Funeral",
@@ -155,13 +155,13 @@
       "googleNews": "https://news.google.com/search?q=Imperial%20Dade",
       "search": "https://www.google.com/search?q=Imperial%20Dade%20California%20packaging",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
           {
-            "title": "Imperial Dade and BradyPLUS Finalize Merger - Cleaning & Maintenance Management",
-            "source": "Cleaning & Maintenance Management",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80ejA5ZlFPcEI5YTlDTENsT0JmQUVNeHZrN2k5VTZ0VWxkdlgtY01LU2FqYVNPbVRCWDB1azRNRUZMUVl3N1BrX0ZCOW9lMW9hRjlaOHJDS3doQWNfWHlfRlJ0NU9LX3VZcGJ6MEhoRW1mV1NVbkMtSUJB?oc=5",
-            "publishedAt": "2026-11-23T23:12+00:00"
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
           },
           {
             "title": "Preparing to Win in 2027: Three Distribution Leaders on the Year Ahead - National Association of Wholesaler-Distributors",
@@ -170,14 +170,20 @@
             "publishedAt": "2026-11-12T08:00+00:00"
           },
           {
-            "title": "Enjay Converters takes over New Method Packaging - Yahoo Finance",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObTRWd0NYOHc2LWc1dDdYWi0wX2JQMmtpZXpVWHR6NFBXOER1Zk45SnZPbElnazZjLWRweWpuMF9vTVl2ZmIzaTJ3OHVlRlNaVmkyaEZuUC1TcDJHWEJyZEYzc1JWSHJBY2NyODdROGhqU3F0dFhNdGtxalFzQnJsVEZZMm9RUlU?oc=5",
-            "publishedAt": "2026-11-16T08:00+00:00"
+            "title": "Bain Capital: 'We would never tell our teams they must invest' - PEI Private Equity",
+            "source": "PEI Private Equity",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmRyLVFuMjZmRHJrR21oRDlmWFFweVg0Vk1aTGVKenV6WnA2dVB6ZDNDVWJsOEozNzZPbHVHZ0ZVZTBpcFR5NThyQmc2akpCYWV1TlFfd29laFlqVnE1NTdLVVFjOGRHaW1NZ3Q3QlZ3MjE3SEU4UkVlQUtLUGh3cEY4YjNwX3pBTUpiVVY3eDFYeEtvM1ozZEt4Yw?oc=5",
+            "publishedAt": "2026-11-11T08:00+00:00"
           }
         ],
         "hiring": [],
         "moves": [
+          {
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
+          },
           {
             "title": "Preparing to Win in 2027: Three Distribution Leaders on the Year Ahead - National Association of Wholesaler-Distributors",
             "source": "National Association of Wholesaler-Distributors",
@@ -187,10 +193,10 @@
         ],
         "items": [
           {
-            "title": "Imperial Dade and BradyPLUS Finalize Merger - Cleaning & Maintenance Management",
-            "source": "Cleaning & Maintenance Management",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80ejA5ZlFPcEI5YTlDTENsT0JmQUVNeHZrN2k5VTZ0VWxkdlgtY01LU2FqYVNPbVRCWDB1azRNRUZMUVl3N1BrX0ZCOW9lMW9hRjlaOHJDS3doQWNfWHlfRlJ0NU9LX3VZcGJ6MEhoRW1mV1NVbkMtSUJB?oc=5",
-            "publishedAt": "2026-11-23T23:12+00:00"
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
           },
           {
             "title": "Preparing to Win in 2027: Three Distribution Leaders on the Year Ahead - National Association of Wholesaler-Distributors",
@@ -199,10 +205,10 @@
             "publishedAt": "2026-11-12T08:00+00:00"
           },
           {
-            "title": "Enjay Converters takes over New Method Packaging - Yahoo Finance",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObTRWd0NYOHc2LWc1dDdYWi0wX2JQMmtpZXpVWHR6NFBXOER1Zk45SnZPbElnazZjLWRweWpuMF9vTVl2ZmIzaTJ3OHVlRlNaVmkyaEZuUC1TcDJHWEJyZEYzc1JWSHJBY2NyODdROGhqU3F0dFhNdGtxalFzQnJsVEZZMm9RUlU?oc=5",
-            "publishedAt": "2026-11-16T08:00+00:00"
+            "title": "Bain Capital: 'We would never tell our teams they must invest' - PEI Private Equity",
+            "source": "PEI Private Equity",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmRyLVFuMjZmRHJrR21oRDlmWFFweVg0Vk1aTGVKenV6WnA2dVB6ZDNDVWJsOEozNzZPbHVHZ0ZVZTBpcFR5NThyQmc2akpCYWV1TlFfd29laFlqVnE1NTdLVVFjOGRHaW1NZ3Q3QlZ3MjE3SEU4UkVlQUtLUGh3cEY4YjNwX3pBTUpiVVY3eDFYeEtvM1ozZEt4Yw?oc=5",
+            "publishedAt": "2026-11-11T08:00+00:00"
           }
         ],
         "query": "\"Imperial Dade\" packaging OR corrugated OR distribution when:30d",
@@ -219,7 +225,7 @@
       "googleNews": "https://news.google.com/search?q=Uline",
       "search": "https://www.google.com/search?q=Uline%20packaging%20California",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
           {
             "title": "Uline Opens 1.25 Million-Square-Foot Connecticut Distribution Center - Distribution Strategy Group",
@@ -234,9 +240,9 @@
             "publishedAt": "2026-11-12T15:10+00:00"
           },
           {
-            "title": "Broadwing Capital Enters Specialty Distribution, Acquires Supply Side - National Association of Wholesaler-Distributors",
-            "source": "National Association of Wholesaler-Distributors",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVl0X3hmNVNNTzhZRVZxRXNNaG1LajZHYnNPMlNHSWFmeWJwd1NtdEdhbUlLSWY2RzY3Ty1qbC1ocThoX2x1cUk5UWdULTNDQ0dkbXAwRFlYeGgta1htSW56TGI4VVFxdnBaaHBVVW03OTVtY1Mzb0VyRUExVWQzczRMbG01TmxrLTRMMERmTFdEajBYa3Z2eUgzX2JBc2s?oc=5",
+            "title": "Business Spotlight: In a competitive job market, job security and stability matter more than ever - Hudson Star Observer",
+            "source": "Hudson Star Observer",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSG1XWlU5RGRFeGR1eWo4bFdvVzY0TjlTVzBoX0xzSGlNUWhpSkNZdk5OUm9FRGh1T3RtMXozUUI3M2YzSUJ1YzRIbURrQUpYenFMbFNnb1Z4cWR0ZTBvdC00NUNhQTBtRTBMS3hNRGNQVGVfWVhsUmxfOW9oc0l6RHJ5bDRQbl82RDhpa3FJdjBwUVdXTWRkakhDODUxbXBkcURxczQza3NiRHJ6bjE1TVhQbjdEWlVhR0EyUnlhcmp6MHRTY0RWbWRfYVBYbGU4?oc=5",
             "publishedAt": "2026-11-10T08:00+00:00"
           }
         ],
@@ -255,12 +261,6 @@
             "source": "Distribution Strategy Group",
             "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMW1CSnl2LTQwLVVKR3g4dm44RWRWVURldFM2c2plRVAtUXJicXlpSXFSU1VicTZuNFF2NUI5RERIazRNZXBWcG1rMHFxUDFIenZsdzFQT0JReWdHS1E1cVZid29nNjRQdlR3SGo1ekJURU5TcElkbE44OEJwSHlhcGkybVFhcEpFVWYtTk93cVpweVczQnotNkJ1c2dyLWIxWE02SjlRRjE0d2dUd2dz?oc=5",
             "publishedAt": "2026-11-23T16:32+00:00"
-          },
-          {
-            "title": "Broadwing Capital Enters Specialty Distribution, Acquires Supply Side - National Association of Wholesaler-Distributors",
-            "source": "National Association of Wholesaler-Distributors",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVl0X3hmNVNNTzhZRVZxRXNNaG1LajZHYnNPMlNHSWFmeWJwd1NtdEdhbUlLSWY2RzY3Ty1qbC1ocThoX2x1cUk5UWdULTNDQ0dkbXAwRFlYeGgta1htSW56TGI4VVFxdnBaaHBVVW03OTVtY1Mzb0VyRUExVWQzczRMbG01TmxrLTRMMERmTFdEajBYa3Z2eUgzX2JBc2s?oc=5",
-            "publishedAt": "2026-11-10T08:00+00:00"
           }
         ],
         "items": [
@@ -277,9 +277,9 @@
             "publishedAt": "2026-11-12T15:10+00:00"
           },
           {
-            "title": "Broadwing Capital Enters Specialty Distribution, Acquires Supply Side - National Association of Wholesaler-Distributors",
-            "source": "National Association of Wholesaler-Distributors",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVl0X3hmNVNNTzhZRVZxRXNNaG1LajZHYnNPMlNHSWFmeWJwd1NtdEdhbUlLSWY2RzY3Ty1qbC1ocThoX2x1cUk5UWdULTNDQ0dkbXAwRFlYeGgta1htSW56TGI4VVFxdnBaaHBVVW03OTVtY1Mzb0VyRUExVWQzczRMbG01TmxrLTRMMERmTFdEajBYa3Z2eUgzX2JBc2s?oc=5",
+            "title": "Business Spotlight: In a competitive job market, job security and stability matter more than ever - Hudson Star Observer",
+            "source": "Hudson Star Observer",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSG1XWlU5RGRFeGR1eWo4bFdvVzY0TjlTVzBoX0xzSGlNUWhpSkNZdk5OUm9FRGh1T3RtMXozUUI3M2YzSUJ1YzRIbURrQUpYenFMbFNnb1Z4cWR0ZTBvdC00NUNhQTBtRTBMS3hNRGNQVGVfWVhsUmxfOW9oc0l6RHJ5bDRQbl82RDhpa3FJdjBwUVdXTWRkakhDODUxbXBkcURxczQza3NiRHJ6bjE1TVhQbjdEWlVhR0EyUnlhcmp6MHRTY0RWbWRfYVBYbGU4?oc=5",
             "publishedAt": "2026-11-10T08:00+00:00"
           }
         ],
@@ -297,19 +297,19 @@
       "googleNews": "https://news.google.com/search?q=International%20Paper",
       "search": "https://www.google.com/search?q=International%20Paper%20California%20corrugated",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
-          {
-            "title": "International Paper opts to split off, not sell, DS Smith - Packaging Dive",
-            "source": "Packaging Dive",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamJJQWM2QTBIYU5xYkFTY3VSRVgxOHk2Ym1UODZDQ1ZMd1Rya0RnclR1aXZIUXFhc09tdklWQ2hpeGZjazVRU3JzY2lWZkFDRTd3dEdQTW51Z3ZqY3pvbUJLZEs3aVM3SWVzR2p0dWhNN1k1cWNtUUNycTU3S3F0WndCeUN3dmFKdzJmVkhJYw?oc=5",
-            "publishedAt": "2026-11-23T19:38+00:00"
-          },
           {
             "title": "International Paper board approves EMEA packaging spinoff - Reuters",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS21mWWtmV05WYVdXbEhRSnQ4T21VR1oyM0tTeFNyQ242Y0xmRmJyejFnYTk5dnZneTduLURROXhlOWpqMG1NX1lCVjhVdlFvbm5iZ1JsQkNLTFVzem5BWERCM0g2V09KSERNaW1zZm1GaHlzcUVWai1LZjdBVXZNMmlVTWhPZE9YTHBlREpGd0hOSW5YV3F2S29rRFR2QzVTWEUyRg?oc=5",
             "publishedAt": "2026-11-23T12:56+00:00"
+          },
+          {
+            "title": "International Paper opts to split off, not sell, DS Smith - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamJJQWM2QTBIYU5xYkFTY3VSRVgxOHk2Ym1UODZDQ1ZMd1Rya0RnclR1aXZIUXFhc09tdklWQ2hpeGZjazVRU3JzY2lWZkFDRTd3dEdQTW51Z3ZqY3pvbUJLZEs3aVM3SWVzR2p0dWhNN1k1cWNtUUNycTU3S3F0WndCeUN3dmFKdzJmVkhJYw?oc=5",
+            "publishedAt": "2026-11-23T19:38+00:00"
           },
           {
             "title": "International Paper Board of Directors Approves Spin-off of EMEA Packaging Business (DS Smith plc) - PR Newswire",
@@ -322,16 +322,16 @@
         "moves": [],
         "items": [
           {
-            "title": "International Paper opts to split off, not sell, DS Smith - Packaging Dive",
-            "source": "Packaging Dive",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamJJQWM2QTBIYU5xYkFTY3VSRVgxOHk2Ym1UODZDQ1ZMd1Rya0RnclR1aXZIUXFhc09tdklWQ2hpeGZjazVRU3JzY2lWZkFDRTd3dEdQTW51Z3ZqY3pvbUJLZEs3aVM3SWVzR2p0dWhNN1k1cWNtUUNycTU3S3F0WndCeUN3dmFKdzJmVkhJYw?oc=5",
-            "publishedAt": "2026-11-23T19:38+00:00"
-          },
-          {
             "title": "International Paper board approves EMEA packaging spinoff - Reuters",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS21mWWtmV05WYVdXbEhRSnQ4T21VR1oyM0tTeFNyQ242Y0xmRmJyejFnYTk5dnZneTduLURROXhlOWpqMG1NX1lCVjhVdlFvbm5iZ1JsQkNLTFVzem5BWERCM0g2V09KSERNaW1zZm1GaHlzcUVWai1LZjdBVXZNMmlVTWhPZE9YTHBlREpGd0hOSW5YV3F2S29rRFR2QzVTWEUyRg?oc=5",
             "publishedAt": "2026-11-23T12:56+00:00"
+          },
+          {
+            "title": "International Paper opts to split off, not sell, DS Smith - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamJJQWM2QTBIYU5xYkFTY3VSRVgxOHk2Ym1UODZDQ1ZMd1Rya0RnclR1aXZIUXFhc09tdklWQ2hpeGZjazVRU3JzY2lWZkFDRTd3dEdQTW51Z3ZqY3pvbUJLZEs3aVM3SWVzR2p0dWhNN1k1cWNtUUNycTU3S3F0WndCeUN3dmFKdzJmVkhJYw?oc=5",
+            "publishedAt": "2026-11-23T19:38+00:00"
           },
           {
             "title": "International Paper Board of Directors Approves Spin-off of EMEA Packaging Business (DS Smith plc) - PR Newswire",
@@ -354,7 +354,7 @@
       "googleNews": "https://news.google.com/search?q=Pratt%20Industries",
       "search": "https://www.google.com/search?q=Pratt%20Industries%20California%20corrugated",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
           {
             "title": "PATENT\u2014W.D. Wis.: Packaging manufacturer did not infringe convertible shipping box patents - VitalLaw.com",
@@ -419,7 +419,7 @@
       "googleNews": "https://news.google.com/search?q=WestRock",
       "search": "https://www.google.com/search?q=WestRock%20California%20packaging",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
           {
             "title": "DOJ subpoenas Smurfit Westrock, IP, PCA, Cascades over containerboard pricing - Packaging Dive",
@@ -428,16 +428,16 @@
             "publishedAt": "2026-11-04T08:00+00:00"
           },
           {
-            "title": "Smurfit Westrock profits narrow in Q3 - Recycling Today",
-            "source": "Recycling Today",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZUlTbGU0MEpUbWU3TjM0SlFQb095ZDFTNHpmMEYxOWI1elRSQjBZOUtnR25YNmd2eFlQcEFEZVBsOFZwempyWWpUeGJhVG54NHJfdk9GeGtjNkxPdC1pUVVYUkprcXJ4Z1V1MHhBXzJIT1N1TElmMTB1a0RrVUEwOTdDQ1hHbFdRMDdXMjhtRWlCM0lWVE1TTUhxbVFneE1lMmVIMmd3eHBnbUR2Q0Y0dUlCTDR5TGNMQkVmVg?oc=5",
-            "publishedAt": "2026-10-29T07:00+00:00"
-          },
-          {
             "title": "Which Gives You More Of A Packaging Rebound, Smurfit WestRock Or Amcor? - Yahoo Finance",
             "source": "Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRi1USVh4RFowWkp4aHAtR2NlWTJsTTlRU0w1dHpuakpueUh6SUswRTBBcFp3RkdwQlcxOTc1djBVa1Z3YmVaelN5UmE4cDQ2OHZndGhSRXlwdXVvVzFhUmt4TEI5UkxQRWRFR0Z2c1Npdlc0dnN6eG02X2dfYzYzcHpGb1pRV2h5R0tNNzhsUWVTbHVzXy1YaENfQkloY1JKQS13?oc=5",
             "publishedAt": "2026-11-20T19:08+00:00"
+          },
+          {
+            "title": "US Justice Department Probes Packaging Companies Over Box Prices - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTF0Q01IMmVDLWVYZEpwTGlUTjNOMGh4WVVLY3NPd2VwdzRsZk9MbWMydk9lX2xXMkxoanFib2NQdmFnYzRTeTBrQ2dIN2JBRm9XOVdhYldGWGdaa25rQlJBVENXRS0takR5bG0yQlgyWmotMlRkNUtfVmg0TkdqUnlJb3d2RXk3dkVsUlJhdVEyajVnSlJISmZXQjhRa25mOFA4NFJiMDlpdUM2M3RmSzNpUzF4dw?oc=5",
+            "publishedAt": "2026-11-05T08:00+00:00"
           }
         ],
         "hiring": [],
@@ -450,16 +450,16 @@
             "publishedAt": "2026-11-04T08:00+00:00"
           },
           {
-            "title": "Smurfit Westrock profits narrow in Q3 - Recycling Today",
-            "source": "Recycling Today",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZUlTbGU0MEpUbWU3TjM0SlFQb095ZDFTNHpmMEYxOWI1elRSQjBZOUtnR25YNmd2eFlQcEFEZVBsOFZwempyWWpUeGJhVG54NHJfdk9GeGtjNkxPdC1pUVVYUkprcXJ4Z1V1MHhBXzJIT1N1TElmMTB1a0RrVUEwOTdDQ1hHbFdRMDdXMjhtRWlCM0lWVE1TTUhxbVFneE1lMmVIMmd3eHBnbUR2Q0Y0dUlCTDR5TGNMQkVmVg?oc=5",
-            "publishedAt": "2026-10-29T07:00+00:00"
-          },
-          {
             "title": "Which Gives You More Of A Packaging Rebound, Smurfit WestRock Or Amcor? - Yahoo Finance",
             "source": "Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRi1USVh4RFowWkp4aHAtR2NlWTJsTTlRU0w1dHpuakpueUh6SUswRTBBcFp3RkdwQlcxOTc1djBVa1Z3YmVaelN5UmE4cDQ2OHZndGhSRXlwdXVvVzFhUmt4TEI5UkxQRWRFR0Z2c1Npdlc0dnN6eG02X2dfYzYzcHpGb1pRV2h5R0tNNzhsUWVTbHVzXy1YaENfQkloY1JKQS13?oc=5",
             "publishedAt": "2026-11-20T19:08+00:00"
+          },
+          {
+            "title": "US Justice Department Probes Packaging Companies Over Box Prices - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTF0Q01IMmVDLWVYZEpwTGlUTjNOMGh4WVVLY3NPd2VwdzRsZk9MbWMydk9lX2xXMkxoanFib2NQdmFnYzRTeTBrQ2dIN2JBRm9XOVdhYldGWGdaa25rQlJBVENXRS0takR5bG0yQlgyWmotMlRkNUtfVmg0TkdqUnlJb3d2RXk3dkVsUlJhdVEyajVnSlJISmZXQjhRa25mOFA4NFJiMDlpdUM2M3RmSzNpUzF4dw?oc=5",
+            "publishedAt": "2026-11-05T08:00+00:00"
           }
         ],
         "query": "\"WestRock\" packaging OR corrugated OR distribution when:30d",
@@ -476,7 +476,7 @@
       "googleNews": "https://news.google.com/search?q=DS%20Smith",
       "search": "https://www.google.com/search?q=DS%20Smith%20California%20packaging",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
           {
             "title": "DS Smith details \u2018transformation\u2019 prior to spinning off from IP - Packaging Dive",
@@ -548,7 +548,7 @@
       "googleNews": "https://news.google.com/search?q=Associated%20Packaging",
       "search": "https://www.google.com/search?q=Associated%20Packaging%20California",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
           {
             "title": "The packaging compliance data challenge - Packaging Gateway",
@@ -557,20 +557,27 @@
             "publishedAt": "2026-11-06T08:00+00:00"
           },
           {
-            "title": "\u201cSmall design flaws can lead to big waste,\u201d Dhruvi Thakkar, Sleeve Office - Premium Beauty News",
-            "source": "Premium Beauty News",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUGZXUHlfUjFIcTJNOG82clhTekpiN19QYlRvNWUyVmlEVnBaRFJYWW1nQXEyT0NJdm80QmxKcDlBRXR4Wm1SS3BXQldyVjFDQ2JTaW9CWkprZnlqYzFLTmlQWC1EWk1lQmlyckZPejhsc1BKRTNXMnlWYW9MVGJXQmpsYw?oc=5",
-            "publishedAt": "2026-11-20T08:00+00:00"
+            "title": "WuXi AppTec Begins Operations at $500 Million Pharmaceutical Manufacturing Facility in Delaware - citybiz",
+            "source": "citybiz",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUzRFRzdibGN3MkRCQmR3dDQ1SVdTVW5OQmFYODJHQlJsNVlmS2JLRlRUMWVIczZWdFZmMF9qQ0V6aWxqQ3htdFZSWFJEZzVtdDROMEZsLTZyRnJVbFUwVHFJYW4xM2FSU3Z5LTNTWWpaaG5rYmJOZVNScWdGUHpPZmlOcFFMdmdHMy1wX2dsZjNvUldUSEVnYVNJX214OFQwZ25DN0Rwc3RpT0NtSFd0V1hIS2ZoYkQ2MzBueFprYUxpRWEyWlNwekFCWjIxZw?oc=5",
+            "publishedAt": "2026-11-30T13:51+00:00"
           },
           {
-            "title": "Bacteriophages May Influence Intensive Care Pathogen Domination, Narrative Review Finds - Bioengineer.org",
-            "source": "Bioengineer.org",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVjN6S2trUG9pcGlyN0Z2U2poWm53NjA4U2VpR0JjOE52NlR0MlVrT21sNGkyWjhseW13Um9SdG1JS05EWko4RTRVRE95THVWNmJTMVVEUVNEUXdGYXpuY0tBWjZUZmN0WVBRTVNzQk1panctUlViUGk0WU1xMXlnU0g0XzE1elR2NGxIa2RBbnloU3Q0NmlsTDdJRmE4TmdXa2xVYUJFcWdoWmZ0eGJXbA?oc=5",
-            "publishedAt": "2026-11-12T22:24+00:00"
+            "title": "2026 News items - Plastics Dialogue concludes first round of technical discussions after MC14 - World Trade Organization",
+            "source": "World Trade Organization",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnbGVMOE5nZzNWcnNQTEI1Mk9rNmJ6d0ZUSkFvbEUtVTdiM3Rha0JyanRvQ1JoblpEc3MyQTJTSjI5ejZ1X1JFWXdMbmxkbFl4NlVPMFpBWlBjQjI5U3J0WXliUzYxTXpJU2xRZUV4TEJVU2dfWmc?oc=5",
+            "publishedAt": "2026-11-27T08:00+00:00"
           }
         ],
         "hiring": [],
-        "moves": [],
+        "moves": [
+          {
+            "title": "WuXi AppTec Begins Operations at $500 Million Pharmaceutical Manufacturing Facility in Delaware - citybiz",
+            "source": "citybiz",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUzRFRzdibGN3MkRCQmR3dDQ1SVdTVW5OQmFYODJHQlJsNVlmS2JLRlRUMWVIczZWdFZmMF9qQ0V6aWxqQ3htdFZSWFJEZzVtdDROMEZsLTZyRnJVbFUwVHFJYW4xM2FSU3Z5LTNTWWpaaG5rYmJOZVNScWdGUHpPZmlOcFFMdmdHMy1wX2dsZjNvUldUSEVnYVNJX214OFQwZ25DN0Rwc3RpT0NtSFd0V1hIS2ZoYkQ2MzBueFprYUxpRWEyWlNwekFCWjIxZw?oc=5",
+            "publishedAt": "2026-11-30T13:51+00:00"
+          }
+        ],
         "items": [
           {
             "title": "The packaging compliance data challenge - Packaging Gateway",
@@ -579,16 +586,16 @@
             "publishedAt": "2026-11-06T08:00+00:00"
           },
           {
-            "title": "\u201cSmall design flaws can lead to big waste,\u201d Dhruvi Thakkar, Sleeve Office - Premium Beauty News",
-            "source": "Premium Beauty News",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUGZXUHlfUjFIcTJNOG82clhTekpiN19QYlRvNWUyVmlEVnBaRFJYWW1nQXEyT0NJdm80QmxKcDlBRXR4Wm1SS3BXQldyVjFDQ2JTaW9CWkprZnlqYzFLTmlQWC1EWk1lQmlyckZPejhsc1BKRTNXMnlWYW9MVGJXQmpsYw?oc=5",
-            "publishedAt": "2026-11-20T08:00+00:00"
+            "title": "WuXi AppTec Begins Operations at $500 Million Pharmaceutical Manufacturing Facility in Delaware - citybiz",
+            "source": "citybiz",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUzRFRzdibGN3MkRCQmR3dDQ1SVdTVW5OQmFYODJHQlJsNVlmS2JLRlRUMWVIczZWdFZmMF9qQ0V6aWxqQ3htdFZSWFJEZzVtdDROMEZsLTZyRnJVbFUwVHFJYW4xM2FSU3Z5LTNTWWpaaG5rYmJOZVNScWdGUHpPZmlOcFFMdmdHMy1wX2dsZjNvUldUSEVnYVNJX214OFQwZ25DN0Rwc3RpT0NtSFd0V1hIS2ZoYkQ2MzBueFprYUxpRWEyWlNwekFCWjIxZw?oc=5",
+            "publishedAt": "2026-11-30T13:51+00:00"
           },
           {
-            "title": "Bacteriophages May Influence Intensive Care Pathogen Domination, Narrative Review Finds - Bioengineer.org",
-            "source": "Bioengineer.org",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVjN6S2trUG9pcGlyN0Z2U2poWm53NjA4U2VpR0JjOE52NlR0MlVrT21sNGkyWjhseW13Um9SdG1JS05EWko4RTRVRE95THVWNmJTMVVEUVNEUXdGYXpuY0tBWjZUZmN0WVBRTVNzQk1panctUlViUGk0WU1xMXlnU0g0XzE1elR2NGxIa2RBbnloU3Q0NmlsTDdJRmE4TmdXa2xVYUJFcWdoWmZ0eGJXbA?oc=5",
-            "publishedAt": "2026-11-12T22:24+00:00"
+            "title": "2026 News items - Plastics Dialogue concludes first round of technical discussions after MC14 - World Trade Organization",
+            "source": "World Trade Organization",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnbGVMOE5nZzNWcnNQTEI1Mk9rNmJ6d0ZUSkFvbEUtVTdiM3Rha0JyanRvQ1JoblpEc3MyQTJTSjI5ejZ1X1JFWXdMbmxkbFl4NlVPMFpBWlBjQjI5U3J0WXliUzYxTXpJU2xRZUV4TEJVU2dfWmc?oc=5",
+            "publishedAt": "2026-11-27T08:00+00:00"
           }
         ],
         "query": "\"Associated Packaging\" packaging OR corrugated OR distribution when:30d",
@@ -605,7 +612,7 @@
       "googleNews": "https://news.google.com/search?q=Berlin%20Packaging",
       "search": "https://www.google.com/search?q=Berlin%20Packaging%20California",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
           {
             "title": "Berlin Packaging and Kreatos Win Silver at the 2026 Pentawards for QBK Hair Care Packaging - Yahoo Finance",
@@ -614,20 +621,27 @@
             "publishedAt": "2026-11-18T08:00+00:00"
           },
           {
-            "title": "The Next Wave of Secondary Fiber-Based Packaging - Packaging Strategies",
-            "source": "Packaging Strategies",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZEhRcl95SmUyby1Ja0ExdUltUnpRYkpNakpkQk9KbzB3ZHliUHVTZFcwUzJONWJzOTVNTDdXTWN4WEVPdHUydEpocmRPRGpQQWY4MXVmdXZVZUZ1Ylc1VHZXb2p0Xy02a2tFUXhzbjV2eS1xemZ5NjZvTHVEaURKbEZnR3RuVF9WVkN4V0hsNHBjaUVWRnVHOVYzdDhQejNKaWc?oc=5",
-            "publishedAt": "2026-11-01T07:00+00:00"
+            "title": "Berlin Packaging & Kreatos Win Silver at the 2026 Pentawards - Beauty Packaging",
+            "source": "Beauty Packaging",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1FULW9fdHpIbFRjeUdaaTVSRExpZDFTeE9URkhiWm54X0hlQWpHZ3VmYW90VXRkOG1ieGJnWWNneUY2VXduSmtTRmZ3ZXFEdHY5ck1QY2NZS1RZamhzWFRSTy1qT1BUTkprNGNvRjVHQmlDcFVWVHFJTU5ZSnNsQzZZMUxlVHZwY0dqVDVwTDF3X1ZSclN0YzFiYlVYRnFUWHIwRWRiRm0?oc=5",
+            "publishedAt": "2026-11-23T14:15+00:00"
           },
           {
-            "title": "Smells Good Enough to Eat: The Rise of Gourmand Fragrances - Beauty Packaging",
-            "source": "Beauty Packaging",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVLLTBsSlBrX3p5dDZRNDdkSnRrMWk4eVh3REtQMWZpVWVrNG5GZ0lWWHpta1YxRTgzZ2V1Wm5qVXFxQjBsUWN3Yl83S3prNlRNSmIxNGd3UG80OXpwLTRFb2dsVzg1ZE9ZSFpISWs2VmoxT1I4QUNfc0pleDNrM3JNZng3VmkwNnotajh5OWZaS0FES1ZabzREMmVjRDA?oc=5",
-            "publishedAt": "2026-11-04T08:00+00:00"
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
           }
         ],
         "hiring": [],
-        "moves": [],
+        "moves": [
+          {
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
+          }
+        ],
         "items": [
           {
             "title": "Berlin Packaging and Kreatos Win Silver at the 2026 Pentawards for QBK Hair Care Packaging - Yahoo Finance",
@@ -636,16 +650,16 @@
             "publishedAt": "2026-11-18T08:00+00:00"
           },
           {
-            "title": "The Next Wave of Secondary Fiber-Based Packaging - Packaging Strategies",
-            "source": "Packaging Strategies",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZEhRcl95SmUyby1Ja0ExdUltUnpRYkpNakpkQk9KbzB3ZHliUHVTZFcwUzJONWJzOTVNTDdXTWN4WEVPdHUydEpocmRPRGpQQWY4MXVmdXZVZUZ1Ylc1VHZXb2p0Xy02a2tFUXhzbjV2eS1xemZ5NjZvTHVEaURKbEZnR3RuVF9WVkN4V0hsNHBjaUVWRnVHOVYzdDhQejNKaWc?oc=5",
-            "publishedAt": "2026-11-01T07:00+00:00"
+            "title": "Berlin Packaging & Kreatos Win Silver at the 2026 Pentawards - Beauty Packaging",
+            "source": "Beauty Packaging",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1FULW9fdHpIbFRjeUdaaTVSRExpZDFTeE9URkhiWm54X0hlQWpHZ3VmYW90VXRkOG1ieGJnWWNneUY2VXduSmtTRmZ3ZXFEdHY5ck1QY2NZS1RZamhzWFRSTy1qT1BUTkprNGNvRjVHQmlDcFVWVHFJTU5ZSnNsQzZZMUxlVHZwY0dqVDVwTDF3X1ZSclN0YzFiYlVYRnFUWHIwRWRiRm0?oc=5",
+            "publishedAt": "2026-11-23T14:15+00:00"
           },
           {
-            "title": "Smells Good Enough to Eat: The Rise of Gourmand Fragrances - Beauty Packaging",
-            "source": "Beauty Packaging",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVLLTBsSlBrX3p5dDZRNDdkSnRrMWk4eVh3REtQMWZpVWVrNG5GZ0lWWHpta1YxRTgzZ2V1Wm5qVXFxQjBsUWN3Yl83S3prNlRNSmIxNGd3UG80OXpwLTRFb2dsVzg1ZE9ZSFpISWs2VmoxT1I4QUNfc0pleDNrM3JNZng3VmkwNnotajh5OWZaS0FES1ZabzREMmVjRDA?oc=5",
-            "publishedAt": "2026-11-04T08:00+00:00"
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
           }
         ],
         "query": "\"Berlin Packaging\" packaging OR corrugated OR distribution when:30d",
@@ -662,48 +676,54 @@
       "googleNews": "https://news.google.com/search?q=SupplyOne",
       "search": "https://www.google.com/search?q=SupplyOne%20California%20packaging",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
           {
-            "title": "Broadwing Capital Enters Specialty Distribution, Acquires Supply Side - National Association of Wholesaler-Distributors",
-            "source": "National Association of Wholesaler-Distributors",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVl0X3hmNVNNTzhZRVZxRXNNaG1LajZHYnNPMlNHSWFmeWJwd1NtdEdhbUlLSWY2RzY3Ty1qbC1ocThoX2x1cUk5UWdULTNDQ0dkbXAwRFlYeGgta1htSW56TGI4VVFxdnBaaHBVVW03OTVtY1Mzb0VyRUExVWQzczRMbG01TmxrLTRMMERmTFdEajBYa3Z2eUgzX2JBc2s?oc=5",
-            "publishedAt": "2026-11-10T08:00+00:00"
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
           },
           {
-            "title": "List of 17 Acquisitions by SupplyOne (Nov 2026) - Tracxn",
-            "source": "Tracxn",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWpSVy1Dakdha1RFU21UYld0QUdWcGpwX0ZTeFZVV3o4NlRhUkc3QWF4ODlWTW43N0xONV9sb0cyOW9NaFg0Vkx1dEp0NndSb1lVY0RLZUZUSkJyTzZTcGtTc2tJLV9EQWc2RmpCV0E3b3RiSXgyQTJJRi14bTl2MzVselpvUDJtWjljeWZzRHRRRmxvbU1scGRGUFlCSERxSFFmMzloY0c?oc=5",
-            "publishedAt": "2026-11-01T07:00+00:00"
+            "title": "From Oyster Shell Waste to Commercially Viable Packaging: A Journey That Began in 2009 - Sustainable Packaging News",
+            "source": "Sustainable Packaging News",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGTTVZbEdlUV9TQjlDYkFQcl9xbXRVTEsxVGtSX2ZsbnNDVDRlUW5NU19KNFRwTV9uUUI0eTIxVTNUUVU5NHlDeWhUdjM1MWRBYklGNHVn0gFgQVVfeXFMTkNwY0hVUjlub1dUYy1zMXd3SENTVkN2OU1Ec096VzVfOXRKYklTUFJlSFhXcmM5SFpId091MXFjMXd1SV8yR0NtZTI4QVBxM0FIUE11TVNBWHRwTXIyTm1I?oc=5",
+            "publishedAt": "2026-11-26T10:39+00:00"
+          },
+          {
+            "title": "One Year On: Digital Label Printing Gains Momentum in Central Asia - WhatTheyThink",
+            "source": "WhatTheyThink",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdWhsUUFvY3FCOU5VbDNQY1Nzc2hLUVdJTWg0SFJFV1hJZ1JvdjNDZGRYNnV5T3dRVDZ2aE9PVlBkS0VTQzZjY2dfdWZPTTRkOWNkVUJHSFhGbkdBcVNpOVJqVUl6UVdtYWJJdHIxbG9HQ2pweWxtbzJnMVBIRlp3M0NLVUhudW5HUmFvSE9neXNXNkgwZXpCMllwbUpGUTFTRmVLdw?oc=5",
+            "publishedAt": "2026-11-30T03:04+00:00"
           }
         ],
         "hiring": [],
         "moves": [
           {
-            "title": "Broadwing Capital Enters Specialty Distribution, Acquires Supply Side - National Association of Wholesaler-Distributors",
-            "source": "National Association of Wholesaler-Distributors",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVl0X3hmNVNNTzhZRVZxRXNNaG1LajZHYnNPMlNHSWFmeWJwd1NtdEdhbUlLSWY2RzY3Ty1qbC1ocThoX2x1cUk5UWdULTNDQ0dkbXAwRFlYeGgta1htSW56TGI4VVFxdnBaaHBVVW03OTVtY1Mzb0VyRUExVWQzczRMbG01TmxrLTRMMERmTFdEajBYa3Z2eUgzX2JBc2s?oc=5",
-            "publishedAt": "2026-11-10T08:00+00:00"
-          },
-          {
-            "title": "List of 17 Acquisitions by SupplyOne (Nov 2026) - Tracxn",
-            "source": "Tracxn",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWpSVy1Dakdha1RFU21UYld0QUdWcGpwX0ZTeFZVV3o4NlRhUkc3QWF4ODlWTW43N0xONV9sb0cyOW9NaFg0Vkx1dEp0NndSb1lVY0RLZUZUSkJyTzZTcGtTc2tJLV9EQWc2RmpCV0E3b3RiSXgyQTJJRi14bTl2MzVselpvUDJtWjljeWZzRHRRRmxvbU1scGRGUFlCSERxSFFmMzloY0c?oc=5",
-            "publishedAt": "2026-11-01T07:00+00:00"
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
           }
         ],
         "items": [
           {
-            "title": "Broadwing Capital Enters Specialty Distribution, Acquires Supply Side - National Association of Wholesaler-Distributors",
-            "source": "National Association of Wholesaler-Distributors",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVl0X3hmNVNNTzhZRVZxRXNNaG1LajZHYnNPMlNHSWFmeWJwd1NtdEdhbUlLSWY2RzY3Ty1qbC1ocThoX2x1cUk5UWdULTNDQ0dkbXAwRFlYeGgta1htSW56TGI4VVFxdnBaaHBVVW03OTVtY1Mzb0VyRUExVWQzczRMbG01TmxrLTRMMERmTFdEajBYa3Z2eUgzX2JBc2s?oc=5",
-            "publishedAt": "2026-11-10T08:00+00:00"
+            "title": "Tracking packaging mergers and acquisitions in 2026 - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUxfSkI0Q1hJcmUwUDZDX0hXLUVLX3lXZnFkZXBxbWxaWUdSXzdVbGJEenBhN1hwblNQM05MU3lnOVVZUnR5LW5XeGg5T0lQOW1jTjRkLVVxN0ZYaEY1a0pDdHVYR2tkejlLVWtYWHBqUjRyZDhGTVdJNUF2Y1o4dmE0SXJUYmlBSVJaaW5TaS1QOWxGSURoajNmMWJ0TDY0WnQwaw?oc=5",
+            "publishedAt": "2026-11-24T08:00+00:00"
           },
           {
-            "title": "List of 17 Acquisitions by SupplyOne (Nov 2026) - Tracxn",
-            "source": "Tracxn",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWpSVy1Dakdha1RFU21UYld0QUdWcGpwX0ZTeFZVV3o4NlRhUkc3QWF4ODlWTW43N0xONV9sb0cyOW9NaFg0Vkx1dEp0NndSb1lVY0RLZUZUSkJyTzZTcGtTc2tJLV9EQWc2RmpCV0E3b3RiSXgyQTJJRi14bTl2MzVselpvUDJtWjljeWZzRHRRRmxvbU1scGRGUFlCSERxSFFmMzloY0c?oc=5",
-            "publishedAt": "2026-11-01T07:00+00:00"
+            "title": "From Oyster Shell Waste to Commercially Viable Packaging: A Journey That Began in 2009 - Sustainable Packaging News",
+            "source": "Sustainable Packaging News",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGTTVZbEdlUV9TQjlDYkFQcl9xbXRVTEsxVGtSX2ZsbnNDVDRlUW5NU19KNFRwTV9uUUI0eTIxVTNUUVU5NHlDeWhUdjM1MWRBYklGNHVn0gFgQVVfeXFMTkNwY0hVUjlub1dUYy1zMXd3SENTVkN2OU1Ec096VzVfOXRKYklTUFJlSFhXcmM5SFpId091MXFjMXd1SV8yR0NtZTI4QVBxM0FIUE11TVNBWHRwTXIyTm1I?oc=5",
+            "publishedAt": "2026-11-26T10:39+00:00"
+          },
+          {
+            "title": "One Year On: Digital Label Printing Gains Momentum in Central Asia - WhatTheyThink",
+            "source": "WhatTheyThink",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdWhsUUFvY3FCOU5VbDNQY1Nzc2hLUVdJTWg0SFJFV1hJZ1JvdjNDZGRYNnV5T3dRVDZ2aE9PVlBkS0VTQzZjY2dfdWZPTTRkOWNkVUJHSFhGbkdBcVNpOVJqVUl6UVdtYWJJdHIxbG9HQ2pweWxtbzJnMVBIRlp3M0NLVUhudW5HUmFvSE9neXNXNkgwZXpCMllwbUpGUTFTRmVLdw?oc=5",
+            "publishedAt": "2026-11-30T03:04+00:00"
           }
         ],
         "query": "\"SupplyOne\" packaging OR corrugated OR distribution when:30d",
@@ -720,15 +740,8 @@
       "googleNews": "https://news.google.com/search?q=Alliance%20Packaging%20Sacramento",
       "search": "https://www.google.com/search?q=Alliance%20Packaging%20Sacramento%20Sales%20Representative%20Packaging",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
-        "news": [
-          {
-            "title": "Hannah Bell, Performance Vehicle Works Racing, Look to Carry Double Top-10 Momentum into Tri-County Season Finale - Catchfence",
-            "source": "Catchfence",
-            "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSXBPbnJycTBja2pWc3k3cm1pb0pTaWFLcVFPUTBtVmVCa2c5VzgzU2ZYOVN1SXI4TGlFSFMwNHV0bjZHcmpZWi1jUzB2NjRoTXh0bFcweWEyN2hrZGtqU2YzUGUzUGhuMkhPXzFKbk5PcnpHamh6Tk83MlNhbDhvam1oejFOOUtLc3hKOG8ydUxtaGktN2lUZXZTdC0yVWR4cWtSMW1GYlFTZFltay1vd3V4QmRUc1poa3hBU0dCa1ZET0J2aUxMaVZyNEs3a29uVUpqdnFaOWpVQ1B6WEZiYURBLUIxRTVBRHpKY2xiNXA1Ti1haDItTXNxeTF6c3Bfb2pqZVNRcWxobFhYNFEw?oc=5",
-            "publishedAt": "2026-10-30T19:03+00:00"
-          }
-        ],
+        "lastUpdated": "2026-12-01T03:58+00:00",
+        "news": [],
         "hiring": [
           {
             "title": "Sales Representative, Packaging - Sacramento, CA",
@@ -740,14 +753,7 @@
           }
         ],
         "moves": [],
-        "items": [
-          {
-            "title": "Hannah Bell, Performance Vehicle Works Racing, Look to Carry Double Top-10 Momentum into Tri-County Season Finale - Catchfence",
-            "source": "Catchfence",
-            "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSXBPbnJycTBja2pWc3k3cm1pb0pTaWFLcVFPUTBtVmVCa2c5VzgzU2ZYOVN1SXI4TGlFSFMwNHV0bjZHcmpZWi1jUzB2NjRoTXh0bFcweWEyN2hrZGtqU2YzUGUzUGhuMkhPXzFKbk5PcnpHamh6Tk83MlNhbDhvam1oejFOOUtLc3hKOG8ydUxtaGktN2lUZXZTdC0yVWR4cWtSMW1GYlFTZFltay1vd3V4QmRUc1poa3hBU0dCa1ZET0J2aUxMaVZyNEs3a29uVUpqdnFaOWpVQ1B6WEZiYURBLUIxRTVBRHpKY2xiNXA1Ti1haDItTXNxeTF6c3Bfb2pqZVNRcWxobFhYNFEw?oc=5",
-            "publishedAt": "2026-10-30T19:03+00:00"
-          }
-        ],
+        "items": [],
         "query": "\"Alliance Packaging\" packaging OR corrugated OR distribution when:30d",
         "categoryContext": "Corrugated / Packaging Distribution"
       }
@@ -762,7 +768,7 @@
       "googleNews": "https://news.google.com/search?q=Ernest%20Packaging%20Sacramento",
       "search": "https://www.google.com/search?q=Ernest%20Territory%20Sales%20Representative%20Sacramento",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [
           {
             "title": "Sonoco announces CEO succession plan - Recycling Today",
@@ -771,16 +777,16 @@
             "publishedAt": "2026-11-13T08:00+00:00"
           },
           {
+            "title": "Sonoco CEO explains how \u2018looking in the mirror\u2019 drove changes - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0I5djdBek9YcXhfZFhidjFYdWx3NzEwOGQ1X2ZGMFdjQ002emE1Z3AyaVF0X2NucFZGMnFKUVlYUlllWjhqYWpzVjFXQy1HX3U0VEI1aFIwWllndnZCanptMnE2ODN4dEpMSmwwUi1fekNWLXNGUFlnSFdoUy1JalFGQW5RaFNwMjFxSzB2NUtTX2pSSmVSMGMzNjhFMHpTcWdMQw?oc=5",
+            "publishedAt": "2026-11-13T08:00+00:00"
+          },
+          {
             "title": "Sonoco names Ernest Haynes III as next CEO - Packaging Gateway",
             "source": "Packaging Gateway",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95Z3FWMzI0QXpZMmMxelhLNWQxVmJTclYwbmpRdEp3NkY0bmhLQld3dXZvakxscDhBaEllUDZRYVNjbExGNHgyeC0zVl8zQV9HVE5lVFRDVnBCaGNWS1M1bnVCeG5fSkd2RlQzcjBaNjFjeHJhc1pn?oc=5",
             "publishedAt": "2026-11-10T08:00+00:00"
-          },
-          {
-            "title": "Sonoco Names Ernest Haynes CEO as Howard Coker Plans Retirement After 41 Years - citybiz",
-            "source": "citybiz",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdVoxbkRuNmVzYjN3NHRGcEo0ZWE0ZXBJZU1WRTQ1aEM2TXFOd21PRmZuOGF4M0ZxMWQyVjcxUEJNSFFEaXlMWG1Kb0lfd3gxNlFwVVkwWTBnUHVEbVVhVDlrVDdiTWZnOHhUUkt3Y2Q1R0dxMGpIcFlhWVJNQTdoSDJtM2NxRElPdGE2MlV6eUNCMXJyQXlsX3hYVXBYWUsxQWNGendtaUstWmtiNlgxUGdJckp1RTlf?oc=5",
-            "publishedAt": "2026-11-09T08:00+00:00"
           }
         ],
         "hiring": [
@@ -801,16 +807,16 @@
             "publishedAt": "2026-11-13T08:00+00:00"
           },
           {
+            "title": "Sonoco CEO explains how \u2018looking in the mirror\u2019 drove changes - Packaging Dive",
+            "source": "Packaging Dive",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0I5djdBek9YcXhfZFhidjFYdWx3NzEwOGQ1X2ZGMFdjQ002emE1Z3AyaVF0X2NucFZGMnFKUVlYUlllWjhqYWpzVjFXQy1HX3U0VEI1aFIwWllndnZCanptMnE2ODN4dEpMSmwwUi1fekNWLXNGUFlnSFdoUy1JalFGQW5RaFNwMjFxSzB2NUtTX2pSSmVSMGMzNjhFMHpTcWdMQw?oc=5",
+            "publishedAt": "2026-11-13T08:00+00:00"
+          },
+          {
             "title": "Sonoco names Ernest Haynes III as next CEO - Packaging Gateway",
             "source": "Packaging Gateway",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95Z3FWMzI0QXpZMmMxelhLNWQxVmJTclYwbmpRdEp3NkY0bmhLQld3dXZvakxscDhBaEllUDZRYVNjbExGNHgyeC0zVl8zQV9HVE5lVFRDVnBCaGNWS1M1bnVCeG5fSkd2RlQzcjBaNjFjeHJhc1pn?oc=5",
             "publishedAt": "2026-11-10T08:00+00:00"
-          },
-          {
-            "title": "Sonoco Names Ernest Haynes CEO as Howard Coker Plans Retirement After 41 Years - citybiz",
-            "source": "citybiz",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdVoxbkRuNmVzYjN3NHRGcEo0ZWE0ZXBJZU1WRTQ1aEM2TXFOd21PRmZuOGF4M0ZxMWQyVjcxUEJNSFFEaXlMWG1Kb0lfd3gxNlFwVVkwWTBnUHVEbVVhVDlrVDdiTWZnOHhUUkt3Y2Q1R0dxMGpIcFlhWVJNQTdoSDJtM2NxRElPdGE2MlV6eUNCMXJyQXlsX3hYVXBYWUsxQWNGendtaUstWmtiNlgxUGdJckp1RTlf?oc=5",
-            "publishedAt": "2026-11-09T08:00+00:00"
           }
         ],
         "query": "\"Ernest\" packaging OR corrugated OR distribution when:30d",
@@ -827,7 +833,7 @@
       "googleNews": "https://news.google.com/search?q=Bennett%20Packaging",
       "search": "https://www.google.com/search?q=Bennett%20Packaging%20California",
       "signals": {
-        "lastUpdated": "2026-11-27T22:06+00:00",
+        "lastUpdated": "2026-12-01T03:58+00:00",
         "news": [],
         "hiring": [],
         "moves": [],
@@ -839,8 +845,8 @@
   ],
   "sourceType": "hybrid",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-11-27T22:06+00:00",
-  "lastSuccessfulAt": "2026-11-27T22:06+00:00",
+  "lastAttemptedAt": "2026-12-01T03:58+00:00",
+  "lastSuccessfulAt": "2026-12-01T03:58+00:00",
   "sourceLimitations": [
     "Competitor list is curated manually; this script only refreshes public news signals for listed companies.",
     "Google News RSS can miss relevant account-level activity and can include false positives.",

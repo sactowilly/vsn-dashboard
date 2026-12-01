@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T22:06+00:00",
+  "lastUpdated": "2026-12-01T03:58+00:00",
   "sourceStrength": "Medium",
   "freshness": "Daily signal feed",
   "whatChanged": "Packaging news signal feed refreshed from public Google News RSS.",
@@ -14,38 +14,45 @@
   ],
   "stories": [
     {
-      "title": "DOJ subpoenas Smurfit Westrock, IP, PCA, Cascades over containerboard pricing - Packaging Dive",
+      "title": "Unpacking the DOJ\u2019s investigation of containerboard producers - Packaging Dive",
       "source": "Packaging Dive",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzY2TGxQM0xJMnljbUk4aVBmX2pTS1pvc1B3cndoUTZZYXBBT2o1ZloxaWVWcV84aURDYnVkMG9Zdl80RUp4emZheFFuc2UyN0dkcjlQd2FUS3hrNHNjN0FCM0JOYnh3R052T0s5Xy16dnZwMk9KV0ptTWJKZUljUnVfOEc3TzJBRWxKbzBiMmgxbHV0VVBKN0FtZEdyUVZYM3Mw?oc=5",
-      "publishedAt": "2026-11-04T08:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUC1jUkNDcXNyNnBBNjlWUVJpY3NXWm1VQ1hvS2pleGVXWDJ6WUdzYW5HX0JqMm5WbTBPRzh2bVRmRC1PSmhSOE1ucUdlQ0x2MEVBT19oYWI4QS1EMTVHWEVxVGxWWlROWTRIRXNQb0VCQzRWZXdtQjVzU0tadmlERlpMRjVVc1ZILWVvcEkxOHpjX1dtaEE5eTdkYVZ3c0ZQUkFDUXgxN2hESTFrMDVtT2FmUmNnOWZQYkN2VjBqdlNzTkU?oc=5",
+      "publishedAt": "2026-11-10T08:00+00:00",
       "impact": "Medium"
     },
     {
-      "title": "C3PS brings together packaging industry and academia - Packaging Strategies",
-      "source": "Packaging Strategies",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSTJvWk9kRzNabDdhN25VekZRU2VMSFgzb0RtRjRmMmRQVUhNbkk4cEtPdGRQZjAzdHBoLUp5dUFIR2VXNTIyZFNoeVFtQi0tT2NFYW5QdWh3eDB0UDctenh0YzJ0RzdlUl83VFNjbGJhRGxQWFNoenh3MDNBZnlYMFFNdFZodnZoQjhTOUFQZ00weDljR0Rya3ZXblRQZm04LXE5RXdfdw?oc=5",
-      "publishedAt": "2026-11-23T18:28+00:00",
+      "title": "US Justice Department Probes Packaging Companies Over Box Prices - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTF0Q01IMmVDLWVYZEpwTGlUTjNOMGh4WVVLY3NPd2VwdzRsZk9MbWMydk9lX2xXMkxoanFib2NQdmFnYzRTeTBrQ2dIN2JBRm9XOVdhYldGWGdaa25rQlJBVENXRS0takR5bG0yQlgyWmotMlRkNUtfVmg0TkdqUnlJb3d2RXk3dkVsUlJhdVEyajVnSlJISmZXQjhRa25mOFA4NFJiMDlpdUM2M3RmSzNpUzF4dw?oc=5",
+      "publishedAt": "2026-11-05T08:00+00:00",
       "impact": "Low"
     },
     {
-      "title": "Packaging industry tackles recycling data gaps with global platform - Packaging Insights",
+      "title": "John Taylor Named President of Georgia-Pacific Corrugated Packaging - Georgia-Pacific",
+      "source": "Georgia-Pacific",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM3ZSREdteTRNUWEzTlpFTmQ2TklaWGl1akZsOTlaMHNLRjd1RWxKZFVSQThNUDJVVklPV3pUZnR0b1FzODc0ZVctNHZYaTB3bEFwbHVldnlGYngwYmJwc3U3Q2E4cU02MUE4b3NQaUlsRXdlT0szRzBGN3dEdVRMTTltcmFUR1p0Z3hiT0REYWY?oc=5",
+      "publishedAt": "2026-11-16T08:00+00:00",
+      "impact": "Medium"
+    },
+    {
+      "title": "Pack Expo 2026: US EPR patchwork pushes packaging industry toward redesign - Packaging Insights",
       "source": "Packaging Insights",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcFdNM3c1b0JBY0FDeG5mVVJPX3FtTnkwOVpEeUFDckw1N2tpWVdMZFpIdmZiMDhzOUFET1BqbnQxU2dRQVNIZEZlRmdJcElHajNucmZlNTF3Z3ZZRXVfdS1lTFM4czh3RS01WlNBS09VZ21xMzFGX05NRm5DLU4yc0VPX3Q1eWV1cktFeQ?oc=5",
-      "publishedAt": "2026-11-23T08:47+00:00",
-      "impact": "Low"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRUxrMzRuVTVSaGN2eGlpTzhTVGk5alQ1RG1QUmYxUUNPei1Cem5CVUphZm5DR19wRlhzX0FkTWhvYi1NOUpQWlJWTHAtVUlYbnNTeUllek1uMm5LelpjbUs1cDBtNHlJRy1WZ1FFbTlrVUpQcXFvSk56M2dWa3YtNEhCd3M1eGVnZjItMm5TR2JDTFpwVUkzTlJWaUdfb0E?oc=5",
+      "publishedAt": "2026-11-02T08:00+00:00",
+      "impact": "Medium"
     },
     {
-      "title": "Australia launches paper-based packaging industry body - Packaging Gateway",
-      "source": "Packaging Gateway",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZkduRC1LeWRwdlI0WFdBY1lGdWtPNU5JT2ZVcnJUcURmdkVpa0JSQTJIOXluYmVSTXhFTnFzbU5aYWJsVVNVazRNcTBGZWRaSWtWRlo1Y0hNVmhmQnFXcXZQSDV2a1J5c2x3VHhZbzFMN3k4TzI5RGRpN0czaVIwVGUyQXYzUQ?oc=5",
-      "publishedAt": "2026-11-25T13:04+00:00",
+      "title": "A look at food packaging before plastic took over - PIRG",
+      "source": "PIRG",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUTVXa0dkTExYN1BIVno0eFRVaEpiR3h3MmlZRjgwYVhiT0E4T1M1Vk1lSUVXTHYxUlA2V2I4RzdabTFMeTdJUkx5cTJkZmI2N2NCOFJEU2RKU2tPY3ZPWFNVVzlDMWYwVG0xTDE1UW9PM0p5aE5ITk1zcy16SF9yeHB3?oc=5",
+      "publishedAt": "2026-11-30T16:18+00:00",
       "impact": "Low"
     },
     {
       "title": "Eat your cup: could edible packaging help solve the world\u2019s plastic problem? - The Guardian",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmtQanl2NHl5Z21mN3hLMXJiTWRaT1VON3RGSW1Odkt0UjNibGVFa3JlUDc4U294ZURBSXEwTkxCT3ZTRGxXMnNDenh2eHR3VlRIVE9wUkE5U2dTYU03aUJJUzFWdDVtd2JsMnhrY1lZdXk1Mk9VRkpnYlhXbmJUaXVvblhmUFJuampQdmx5V08xWl9hQ2NvMTVTMDd1emdCWGNDOTZ2ck5RYW8?oc=5",
-      "publishedAt": "2026-11-20T09:47+00:00",
+      "publishedAt": "2026-11-20T08:00+00:00",
       "impact": "Low"
     },
     {
@@ -56,24 +63,17 @@
       "impact": "Low"
     },
     {
-      "title": "What Mandatory EPR Would Mean for Packaging Companies - Mexico Business News",
-      "source": "Mexico Business News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON0hNbTFrYjNqQTBDcE1pc3dsSkFGaHFrcVl2LVVxMGRCelVKajBxSnYzbWNTLUdRSzJHSnVISk12YUFvSERMZW5XN0pSb3VZRzBFMVlTZzd4WGl3aWk5ZEh1U05qbUF1dndsbE03REt6VVZvMGo0ZXBwN0poSzRRejlhc09PWkVXeUZyOWt1OGZjUktaN21MRjBVUjk3aUs3eF83T01JTl9QMjhoNVlWbHlZX0F3MlU?oc=5",
-      "publishedAt": "2026-11-25T18:42+00:00",
-      "impact": "Medium"
-    },
-    {
-      "title": "Georgia-Pacific Names John Taylor President of Corrugated Packaging Business - citybiz",
-      "source": "citybiz",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3BadG9QaDVxNVBMNEdVMU1yNWVtVG4zUVBtelBEMlEtVm9vM0FuVldOWXJUTWJCcjRabjhmZUxTaUpDdUdZMmdkSFNXaGcycFJwVUJJRkpVZkJiN0U4Uk1vakt2SnRDaDdHZU9xSHFPVnZ2clZUSTlyNHlWQVhKQU92QmZUQTFIX01fcVczZnNqcVA3SHExcENpQ1pqdUo1b2ZZSmFtNUJGcjBxZkxHNkhUWElXdw?oc=5",
-      "publishedAt": "2026-11-16T19:22+00:00",
+      "title": "John Taylor named President of Georgia-Pacific Corrugated Packaging - Papnews",
+      "source": "Papnews",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1JDN2NyMkxEeEgzX3VGYkdSRGYtOFRLV212YXRaYlk1RS1sRTI0ZFB3RTY5VkN0aVJiU0dJWk1CandLSld3cjY1bkpkTnhWQ0tNc2hpallEaWFOOTRqWkVGWHhFUzVIX2tYd1FoTXBZYVVVc0lVVzAzZzVNRGF5LUVlTWtRTk01T3BN?oc=5",
+      "publishedAt": "2026-11-17T08:00+00:00",
       "impact": "Medium"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-11-27T22:06+00:00",
-  "lastSuccessfulAt": "2026-11-27T22:06+00:00",
+  "lastAttemptedAt": "2026-12-01T03:58+00:00",
+  "lastSuccessfulAt": "2026-12-01T03:58+00:00",
   "sourceLimitations": [
     "Public Google News RSS results are a signal feed, not a complete industry news database.",
     "Headlines are not manually verified before publication to this dashboard."
