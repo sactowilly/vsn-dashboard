@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T03:57+00:00",
+  "lastUpdated": "2026-12-03T15:55+00:00",
   "sourceStrength": "High",
   "freshness": "Monthly",
   "sourceLinks": [
@@ -86,12 +86,18 @@
       "us": 4.2,
       "california": 5.1,
       "sacramento": 5.1
+    },
+    {
+      "date": "2026-10",
+      "us": 4.1,
+      "california": 5.0,
+      "sacramento": 4.8
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-01T03:57+00:00",
-  "lastSuccessfulAt": "2026-12-01T03:57+00:00",
+  "lastAttemptedAt": "2026-12-03T15:55+00:00",
+  "lastSuccessfulAt": "2026-12-03T15:55+00:00",
   "sourceLimitations": [
     "Monthly BLS/FRED series can lag the current operating week."
   ]
