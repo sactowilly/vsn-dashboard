@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T15:56+00:00",
+  "lastUpdated": "2026-12-15T10:52+00:00",
   "sourceStrength": "High",
   "freshness": "Live mirror",
   "whatChanged": "USGS and NWS published data were mirrored into local JSON by GitHub Actions.",
@@ -19,69 +19,69 @@
   "events": [
     {
       "type": "Earthquake",
-      "region": "23 km SW of Jal, New Mexico",
+      "region": "44 km SE of Denali National Park, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "109 km SE of Ugashik, Alaska",
+      "region": "1 km N of P\u0101hala, Hawaii",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "5 km NNW of The Geysers, CA",
+      "region": "21 km ESE of Naalehu, Hawaii",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "47 km W of Petrolia, CA",
-      "severity": "Medium"
-    },
-    {
-      "type": "Earthquake",
-      "region": "9 km ENE of Fox, Alaska",
+      "region": "2 km NNW of The Geysers, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "43 km W of Petrolia, CA",
-      "severity": "Medium"
-    },
-    {
-      "type": "Earthquake",
-      "region": "113 km WNW of Yakutat, Alaska",
+      "region": "1 km E of Loma Linda, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "66 km NNW of Karluk, Alaska",
+      "region": "14 km WSW of Toms Place, CA",
       "severity": "Low"
     },
     {
-      "type": "Dense Fog Advisory issued December 3 at 8:55AM MST until December 3 at 9:00AM MST by NWS Phoenix AZ",
-      "region": "Parker Valley; Palo Verde Valley; Chuckwalla Valley",
+      "type": "Earthquake",
+      "region": "64 km ESE of Ugashik, Alaska",
+      "severity": "Low"
+    },
+    {
+      "type": "Earthquake",
+      "region": "14 km WSW of Toms Place, CA",
+      "severity": "Low"
+    },
+    {
+      "type": "Dense Fog Advisory issued December 14 at 11:45PM PST until December 15 at 11:00AM PST by NWS Hanford CA",
+      "region": "Los Banos - Dos Palos; Merced - Madera - Mendota; Planada - Le Grand - Snelling; West Side of Fresno and Kings Counties; Caruthers - San Joaquin - Selma; Fresno-Clovis; Buttonwillow - Lost Hills - I5; Delano-Wasco-Shafter; Hanford - Corcoran - Lemoore; Visalia - Porterville - Reedley; Bakersfield; Southeast San Joaquin Valley; South End San Joaquin Valley",
       "severity": "Moderate"
     },
     {
-      "type": "Wind Advisory issued December 3 at 7:42AM PST until December 5 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
-      "region": "Santa Barbara County Interior Mountains; Eastern Santa Monica Mountains Recreational Area; Santa Susana Mountains; Southern Ventura County Mountains; Northern Ventura County Mountains; Interstate 5 Corridor; Western San Gabriel Mountains and Highway 14 Corridor; Western Antelope Valley Foothills",
+      "type": "Beach Hazards Statement issued December 14 at 9:20PM PST until December 17 at 6:00AM PST by NWS San Francisco CA",
+      "region": "San Francisco; Coastal North Bay Including Point Reyes National Seashore; San Francisco Peninsula Coast; Northern Monterey Bay; Southern Monterey Bay and Big Sur Coast",
       "severity": "Moderate"
     },
     {
-      "type": "Winter Weather Advisory issued December 3 at 7:15AM PST until December 4 at 4:00AM PST by NWS Medford OR",
-      "region": "Western Siskiyou County",
+      "type": "Freezing Fog Advisory issued December 14 at 6:52PM PST until December 15 at 4:00AM PST by NWS Medford OR",
+      "region": "Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and Western Lake County",
       "severity": "Moderate"
     },
     {
-      "type": "Winter Weather Advisory issued December 3 at 7:04AM PST until December 4 at 4:00AM PST by NWS Reno NV",
-      "region": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
+      "type": "Cold Weather Advisory issued December 14 at 11:08AM PST until December 15 at 9:00AM PST by NWS San Francisco CA",
+      "region": "North Bay Interior Valleys; East Bay Interior Valleys; Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
       "severity": "Moderate"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-03T15:56+00:00",
-  "lastSuccessfulAt": "2026-12-03T15:56+00:00",
+  "lastAttemptedAt": "2026-12-15T10:52+00:00",
+  "lastSuccessfulAt": "2026-12-15T10:52+00:00",
   "sourceLimitations": [
     "Mirrors public USGS and NWS feeds; it is not a full supply-chain disruption model."
   ]
