@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T10:52+00:00",
+  "lastUpdated": "2026-12-16T06:39+00:00",
   "sourceStrength": "Medium",
   "freshness": "Daily Sacramento + weekly CA backup",
   "sourceLinks": [
@@ -25,16 +25,16 @@
   "sacramentoDiesel": 6.8002,
   "sacramentoWeekAgoRegular": 5.1909,
   "sacramentoWeekAgoDiesel": 7.1397,
-  "eiaCaliforniaRegular": 5.132,
-  "eiaCaliforniaDiesel": 6.942,
-  "eiaCaliforniaWeekAgoRegular": 5.187,
-  "eiaCaliforniaWeekAgoDiesel": 7.184,
-  "currentDiesel": 6.942,
-  "weekAgoDiesel": 7.184,
+  "eiaCaliforniaRegular": 5.051,
+  "eiaCaliforniaDiesel": 6.522,
+  "eiaCaliforniaWeekAgoRegular": 5.132,
+  "eiaCaliforniaWeekAgoDiesel": 6.942,
+  "currentDiesel": 6.522,
+  "weekAgoDiesel": 6.942,
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-15T10:52+00:00",
-  "lastSuccessfulAt": "2026-12-15T10:52+00:00",
+  "lastAttemptedAt": "2026-12-16T06:39+00:00",
+  "lastSuccessfulAt": "2026-12-16T06:39+00:00",
   "sourceLimitations": [
     "Sacramento AAA values are primary. EIA California weekly prices are used as backup/context only because they are statewide, not Sacramento metro."
   ]

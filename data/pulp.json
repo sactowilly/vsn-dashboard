@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-15T10:52+00:00",
+  "lastUpdated": "2026-12-16T06:39+00:00",
   "sourceStrength": "High",
   "freshness": "Monthly market action + proxy",
-  "whatChanged": "Containerboard +$50/ST is the operating market action; proxy moved +4.1 index points versus the prior published month.",
+  "whatChanged": "Containerboard +$50/ST is the operating market action; proxy moved -3.0 index points versus the prior published month.",
   "sourceLinks": [
     {
       "label": "FRED Pulp, Paper, and Allied Products PPI",
@@ -38,7 +38,7 @@
     "Proxy refreshed from FRED Pulp, Paper, and Allied Products PPI.",
     "Use market action for pricing conversations; use proxy as directional context only."
   ],
-  "currentDeltaIndex": 4.15,
+  "currentDeltaIndex": -3.03,
   "marketAction": {
     "label": "Containerboard +$50/ST",
     "market": "North American containerboard",
@@ -136,10 +136,6 @@
   ],
   "series": [
     {
-      "date": "2025-11",
-      "value": 209.19
-    },
-    {
       "date": "2025-12",
       "value": 205.046
     },
@@ -182,12 +178,16 @@
     {
       "date": "2026-10",
       "value": 228.576
+    },
+    {
+      "date": "2026-11",
+      "value": 225.545
     }
   ],
   "sourceType": "proxy",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-15T10:52+00:00",
-  "lastSuccessfulAt": "2026-12-15T10:52+00:00",
+  "lastAttemptedAt": "2026-12-16T06:39+00:00",
+  "lastSuccessfulAt": "2026-12-16T06:39+00:00",
   "sourceLimitations": [
     "Containerboard market action is curated from public market reporting; FRED/BLS PPI remains a proxy trend only.",
     "This is not a supplier-specific quote and may not match every mill, sheet plant, grade, or customer contract.",

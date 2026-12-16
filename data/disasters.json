@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T10:52+00:00",
+  "lastUpdated": "2026-12-16T06:39+00:00",
   "sourceStrength": "High",
   "freshness": "Live mirror",
   "whatChanged": "USGS and NWS published data were mirrored into local JSON by GitHub Actions.",
@@ -19,69 +19,69 @@
   "events": [
     {
       "type": "Earthquake",
-      "region": "44 km SE of Denali National Park, Alaska",
+      "region": "81 km ESE of Egegik, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "1 km N of P\u0101hala, Hawaii",
+      "region": "8 km NW of The Geysers, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "21 km ESE of Naalehu, Hawaii",
+      "region": "63 km N of Petersville, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "2 km NNW of The Geysers, CA",
+      "region": "91 km SW of El Palmarcito, Mexico",
+      "severity": "High"
+    },
+    {
+      "type": "Earthquake",
+      "region": "8 km W of Cobb, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "1 km E of Loma Linda, CA",
+      "region": "45 km ESE of Denali National Park, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "14 km WSW of Toms Place, CA",
+      "region": "59 km SE of Denali National Park, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "64 km ESE of Ugashik, Alaska",
+      "region": "6 km W of Cobb, CA",
       "severity": "Low"
     },
     {
-      "type": "Earthquake",
-      "region": "14 km WSW of Toms Place, CA",
-      "severity": "Low"
-    },
-    {
-      "type": "Dense Fog Advisory issued December 14 at 11:45PM PST until December 15 at 11:00AM PST by NWS Hanford CA",
-      "region": "Los Banos - Dos Palos; Merced - Madera - Mendota; Planada - Le Grand - Snelling; West Side of Fresno and Kings Counties; Caruthers - San Joaquin - Selma; Fresno-Clovis; Buttonwillow - Lost Hills - I5; Delano-Wasco-Shafter; Hanford - Corcoran - Lemoore; Visalia - Porterville - Reedley; Bakersfield; Southeast San Joaquin Valley; South End San Joaquin Valley",
+      "type": "Cold Weather Advisory issued December 15 at 10:04PM PST until December 16 at 9:00AM PST by NWS San Francisco CA",
+      "region": "Santa Clara Valley Including San Jose; Northern Salinas Valley/Hollister Valley and Carmel Valley",
       "severity": "Moderate"
     },
     {
-      "type": "Beach Hazards Statement issued December 14 at 9:20PM PST until December 17 at 6:00AM PST by NWS San Francisco CA",
-      "region": "San Francisco; Coastal North Bay Including Point Reyes National Seashore; San Francisco Peninsula Coast; Northern Monterey Bay; Southern Monterey Bay and Big Sur Coast",
-      "severity": "Moderate"
-    },
-    {
-      "type": "Freezing Fog Advisory issued December 14 at 6:52PM PST until December 15 at 4:00AM PST by NWS Medford OR",
-      "region": "Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and Western Lake County",
-      "severity": "Moderate"
-    },
-    {
-      "type": "Cold Weather Advisory issued December 14 at 11:08AM PST until December 15 at 9:00AM PST by NWS San Francisco CA",
+      "type": "Cold Weather Advisory issued December 15 at 10:04PM PST until December 16 at 9:00AM PST by NWS San Francisco CA",
       "region": "North Bay Interior Valleys; East Bay Interior Valleys; Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
+      "severity": "Moderate"
+    },
+    {
+      "type": "Cold Weather Advisory issued December 15 at 10:04PM PST until December 17 at 9:00AM PST by NWS San Francisco CA",
+      "region": "North Bay Interior Valleys; East Bay Interior Valleys; Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
+      "severity": "Moderate"
+    },
+    {
+      "type": "Beach Hazards Statement issued December 15 at 9:14PM PST until December 17 at 6:00AM PST by NWS San Francisco CA",
+      "region": "San Francisco; Coastal North Bay Including Point Reyes National Seashore; San Francisco Peninsula Coast; Northern Monterey Bay; Southern Monterey Bay and Big Sur Coast",
       "severity": "Moderate"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-15T10:52+00:00",
-  "lastSuccessfulAt": "2026-12-15T10:52+00:00",
+  "lastAttemptedAt": "2026-12-16T06:39+00:00",
+  "lastSuccessfulAt": "2026-12-16T06:39+00:00",
   "sourceLimitations": [
     "Mirrors public USGS and NWS feeds; it is not a full supply-chain disruption model."
   ]

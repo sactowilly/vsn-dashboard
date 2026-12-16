@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-15T10:52+00:00",
+  "lastUpdated": "2026-12-16T06:39+00:00",
   "sourceStrength": "High",
   "freshness": "Monthly market action + proxy",
-  "whatChanged": "PE resin -$0.15/lb is the operating market action; proxy moved +3.6 index points versus the prior published month.",
+  "whatChanged": "PE resin -$0.15/lb is the operating market action; proxy moved +5.3 index points versus the prior published month.",
   "sourceLinks": [
     {
       "label": "FRED Plastics Material and Resin Manufacturing PPI",
@@ -18,7 +18,7 @@
     "Proxy refreshed from FRED Plastics Material and Resin Manufacturing PPI.",
     "Use market action for pricing conversations; use proxy as directional context only."
   ],
-  "currentDeltaIndex": 3.63,
+  "currentDeltaIndex": 5.3,
   "marketAction": {
     "label": "PE resin -$0.15/lb",
     "market": "North American polyethylene resin",
@@ -111,10 +111,6 @@
   ],
   "series": [
     {
-      "date": "2025-11",
-      "value": 307.1
-    },
-    {
       "date": "2025-12",
       "value": 302.525
     },
@@ -152,17 +148,21 @@
     },
     {
       "date": "2026-09",
-      "value": 332.295
+      "value": 331.861
     },
     {
       "date": "2026-10",
-      "value": 335.923
+      "value": 334.663
+    },
+    {
+      "date": "2026-11",
+      "value": 339.967
     }
   ],
   "sourceType": "proxy",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-15T10:52+00:00",
-  "lastSuccessfulAt": "2026-12-15T10:52+00:00",
+  "lastAttemptedAt": "2026-12-16T06:39+00:00",
+  "lastSuccessfulAt": "2026-12-16T06:39+00:00",
   "sourceLimitations": [
     "Resin market action is curated from public market reporting; FRED/BLS PPI remains a proxy trend only.",
     "Resin pricing varies by polymer, grade, supplier, contract, and spot-versus-contract market.",

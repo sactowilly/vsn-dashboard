@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T10:52+00:00",
+  "lastUpdated": "2026-12-16T06:39+00:00",
   "sourceStrength": "High",
   "freshness": "Weekly backup/context",
   "sourceLinks": [
@@ -12,11 +12,6 @@
     "California backup/context history refreshed from EIA weekly retail gasoline and diesel prices."
   ],
   "series": [
-    {
-      "date": "2026-09-21",
-      "regular": 6.003,
-      "diesel": 8.246
-    },
     {
       "date": "2026-09-28",
       "regular": 6.189,
@@ -71,12 +66,17 @@
       "date": "2026-12-07",
       "regular": 5.132,
       "diesel": 6.942
+    },
+    {
+      "date": "2026-12-14",
+      "regular": 5.051,
+      "diesel": 6.522
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-15T10:52+00:00",
-  "lastSuccessfulAt": "2026-12-15T10:52+00:00",
+  "lastAttemptedAt": "2026-12-16T06:39+00:00",
+  "lastSuccessfulAt": "2026-12-16T06:39+00:00",
   "sourceLimitations": [
     "EIA California weekly prices are not Sacramento metro prices; they are backup/context for the Sacramento-first AAA view."
   ]
