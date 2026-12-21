@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T06:39+00:00",
+  "lastUpdated": "2026-12-21T21:44+00:00",
   "sourceStrength": "High",
   "freshness": "Live mirror",
   "whatChanged": "USGS and NWS published data were mirrored into local JSON by GitHub Actions.",
@@ -19,69 +19,69 @@
   "events": [
     {
       "type": "Earthquake",
-      "region": "81 km ESE of Egegik, Alaska",
+      "region": "47 km W of Salamatof, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "8 km NW of The Geysers, CA",
+      "region": "10 km WNW of The Geysers, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "63 km N of Petersville, Alaska",
+      "region": "10 km WNW of The Geysers, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "91 km SW of El Palmarcito, Mexico",
-      "severity": "High"
-    },
-    {
-      "type": "Earthquake",
-      "region": "8 km W of Cobb, CA",
+      "region": "10 km WNW of The Geysers, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "45 km ESE of Denali National Park, Alaska",
+      "region": "51 km WNW of Nikiski, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "59 km SE of Denali National Park, Alaska",
+      "region": "12 km ESE of Whittier, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "6 km W of Cobb, CA",
+      "region": "40 km NE of Chase, Alaska",
       "severity": "Low"
     },
     {
-      "type": "Cold Weather Advisory issued December 15 at 10:04PM PST until December 16 at 9:00AM PST by NWS San Francisco CA",
-      "region": "Santa Clara Valley Including San Jose; Northern Salinas Valley/Hollister Valley and Carmel Valley",
+      "type": "Earthquake",
+      "region": "26 km W of Lowell Point, Alaska",
+      "severity": "Low"
+    },
+    {
+      "type": "Coastal Flood Advisory issued December 21 at 1:29PM PST until December 26 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
+      "region": "Malibu Coast; Los Angeles County Beaches",
+      "severity": "Minor"
+    },
+    {
+      "type": "Coastal Flood Advisory issued December 21 at 1:29PM PST until December 26 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
+      "region": "Ventura County Beaches",
+      "severity": "Minor"
+    },
+    {
+      "type": "Beach Hazards Statement issued December 21 at 1:29PM PST until December 22 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
+      "region": "Santa Barbara County Southwestern Coast; Santa Barbara County Southeastern Coast",
       "severity": "Moderate"
     },
     {
-      "type": "Cold Weather Advisory issued December 15 at 10:04PM PST until December 16 at 9:00AM PST by NWS San Francisco CA",
-      "region": "North Bay Interior Valleys; East Bay Interior Valleys; Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
-      "severity": "Moderate"
-    },
-    {
-      "type": "Cold Weather Advisory issued December 15 at 10:04PM PST until December 17 at 9:00AM PST by NWS San Francisco CA",
-      "region": "North Bay Interior Valleys; East Bay Interior Valleys; Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
-      "severity": "Moderate"
-    },
-    {
-      "type": "Beach Hazards Statement issued December 15 at 9:14PM PST until December 17 at 6:00AM PST by NWS San Francisco CA",
-      "region": "San Francisco; Coastal North Bay Including Point Reyes National Seashore; San Francisco Peninsula Coast; Northern Monterey Bay; Southern Monterey Bay and Big Sur Coast",
-      "severity": "Moderate"
+      "type": "High Surf Advisory issued December 21 at 1:29PM PST until December 22 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+      "region": "Ventura County Beaches",
+      "severity": "Minor"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-16T06:39+00:00",
-  "lastSuccessfulAt": "2026-12-16T06:39+00:00",
+  "lastAttemptedAt": "2026-12-21T21:44+00:00",
+  "lastSuccessfulAt": "2026-12-21T21:44+00:00",
   "sourceLimitations": [
     "Mirrors public USGS and NWS feeds; it is not a full supply-chain disruption model."
   ]

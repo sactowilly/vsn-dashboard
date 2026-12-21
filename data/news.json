@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T06:39+00:00",
+  "lastUpdated": "2026-12-21T21:44+00:00",
   "sourceStrength": "Medium",
   "freshness": "Daily signal feed",
   "whatChanged": "Packaging news signal feed refreshed from public Google News RSS.",
@@ -24,7 +24,14 @@
       "title": "America\u2019s packaging giant is back in its box - The Economist",
       "source": "The Economist",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTEhPd2pNcVM0NWlTc1dwc2dUR2lGVVcwMGdTOUdlNktKeUpHU2hiWThRQUVtUm12eXRkNks0NDFiX2M5NnJtYW80aVVkdElUSEFtY2xBOG5JdGVCZU9EcFhVbjFzUFpQS2ppR3Z5dlQzLXNZTDRJT1ZhTXZkVmJRaHlHMVZ3d2ZNRk5WZVpZd3VjMjg?oc=5",
-      "publishedAt": "2026-12-09T18:20+00:00",
+      "publishedAt": "2026-12-09T08:00+00:00",
+      "impact": "Low"
+    },
+    {
+      "title": "What lies ahead for the global packaging industry? - Packaging Gateway",
+      "source": "Packaging Gateway",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcGcyMTBTZVN0SUlFRUtiM2I0bXFaLWZXTHBMb1lnMndrNm9xQkRpNkY4TER1VEhYRTUxekY3VzJTSjFOSVJzeFdoQnhfMVJiZmg3RE1HM2VXMW9RRFNvYURJdUlMZ0pfWmFUWlVUU0dPbHQ4VDRfRlB1S25CT0pHTUhfRVZmUlF6ZVhtbll6RVh1Y3BOY01rbw?oc=5",
+      "publishedAt": "2026-12-18T04:41+00:00",
       "impact": "Low"
     },
     {
@@ -35,18 +42,25 @@
       "impact": "Low"
     },
     {
-      "title": "Five packaging innovations that could transform the industry - Packaging Gateway",
-      "source": "Packaging Gateway",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLU5WR2xDTThsNVc5VE9lMmhpU2pTdHVBNkFfMkVBYjBzcVRjeThXZzdaWTNHUWNoeHBHS1FZTTR6YVFBODV5RnJid0tzaG4zMm14NWVGZDB5ZWRmY3c4ZkduQ2xCalRjUGJrc1dfYU15SjVsTENPeUZkS1BOeTduNTZqdFJsSkpQSVh6ckdRSmJmdlRTeFVLU2pBT3hCTlk5MXRRYkk3Zw?oc=5",
-      "publishedAt": "2026-12-14T00:43+00:00",
-      "impact": "Low"
-    },
-    {
       "title": "Chattanooga based M&M Industries to merge with Norton Packaging - WTVC",
       "source": "WTVC",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGtTMC1LV0VVdll6dFVTbE5UYTJrMXp1bklQdy1kTW5OS2ttUXptaTdSUHNxeWl0aXU1OGdfWFJwRE5QUFlVR3psVFJkRTBXSlBJQk1UTW15ZVpXZlFkc0xVSlBLNDg0VExnbDNkVmdQbzlhMkdMN3MzWlp5dlg5LUVaaVN3dDNqSllocmY3WEpXS0oxRmlFRXpremNnMTQ?oc=5",
-      "publishedAt": "2026-12-11T19:43+00:00",
+      "publishedAt": "2026-12-11T08:00+00:00",
       "impact": "Low"
+    },
+    {
+      "title": "Championing sustainability: How IOM3 is supporting the sustainable packaging industry - Innovation News Network",
+      "source": "Innovation News Network",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaHp5bFEtVU5OeW15NnBncFVna1lPUkdpR1dtUVE0UVNHZlBhLUlMXzJqYk0zUWRIOEFmRXdmQXh6aFZ2SkVuUnpuZzVPZ0I1aXRVYUNaNkNiMmM3NV9IYkRrT3ZLUkNLUk9uVzhJODNHaTctdi0wM3RzeWJUeFpMZGVHSWFpUzhkRXlYSGxlUHJXT0k3S1RfNXhtRDVyWl90R0lpT19SSU9idGplMnROMkpXX0p5SVRHbC1IbnlLLU91VXl2NVlCaQ?oc=5",
+      "publishedAt": "2026-12-08T07:19+00:00",
+      "impact": "Low"
+    },
+    {
+      "title": "Packaging Insights reviews 2026: PPWR, California EPR, market pressures & innovations - Packaging Insights",
+      "source": "Packaging Insights",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlU1VDhURnM0TngtOVlOMHIxQTEyT2x1bFozMHpxMXU4UFVyZ1E3eGpHRDh3aXd5WGFSbWRLaFE2RExKY0VoTFhkaXRtd3hHWUFiR01nbUR6UlpxbFJOM01MTkdIdUZBWFkzR0dnelNjS1ItNGlHem9nbm5UR2x2X3ZjVGxPZDl3c2c?oc=5",
+      "publishedAt": "2026-12-21T15:30+00:00",
+      "impact": "Medium"
     },
     {
       "title": "IonKraft Raises \u20ac9 Million to Make Plastic Packaging Easier to Recycle - ESG Today",
@@ -54,26 +68,12 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMm16dEx6M1dyQWE0SkVBYVdQOWl2WXpwNFRYLVdiZUV5MktVQTVlWl90WDhYN1ZTa3lpNkhET1g4VmlpRHJKNHVucVVsRjhNR3h3MXlORFdyUnB0Tmhycld6VlVqeTRDRUM1NmU5YWxqZ3YtWGVyNGozOWRQR0lIUUJ4NnZ5RG5aanF6TXpvdGdWaFZBYlFMMmJNRkg?oc=5",
       "publishedAt": "2026-12-15T14:57+00:00",
       "impact": "High"
-    },
-    {
-      "title": "Why this Wisconsin company is rethinking the packaging business - BizTimes - Milwaukee Business News",
-      "source": "BizTimes - Milwaukee Business News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWS1NcTNfc3ZzbS02UFVsWlZxOWNyaVJFdU1DVUl2eFVVeW5sUl9GelZmMDF3QU0zZlF3TnI4Ylhnd2ZZQVFhVUhJa1R6a01oLUZKLWFOZzBnQVVvWG1OMTg1UkU0TG1neFFUTElsdWZGRjdFVVR0WUZIejRxMmpwbWpKbFNadFE3NFVJejB3?oc=5",
-      "publishedAt": "2026-12-07T18:05+00:00",
-      "impact": "Low"
-    },
-    {
-      "title": "Australia launches paper-based packaging industry body - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUkM4TEg0UFVJVWIwZnQyNXVIa2lGNHZIQ1lHbU1aOHlLS1BEc3h4YXh2WkNYR2NnOENJU2YyMHNNMFg3U1Y3MDBrLXJESHNwSnpWVXNWeTFUdzgtUENFLUUtWTF0eXNCU3kwbXlTWVZEOXNGOUpKWjQ5LWVPNGtfbllFaktaQVZlbkNKeXhfSQ?oc=5",
-      "publishedAt": "2026-11-25T08:00+00:00",
-      "impact": "Low"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-16T06:39+00:00",
-  "lastSuccessfulAt": "2026-12-16T06:39+00:00",
+  "lastAttemptedAt": "2026-12-21T21:44+00:00",
+  "lastSuccessfulAt": "2026-12-21T21:44+00:00",
   "sourceLimitations": [
     "Public Google News RSS results are a signal feed, not a complete industry news database.",
     "Headlines are not manually verified before publication to this dashboard."
