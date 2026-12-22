@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T21:44+00:00",
+  "lastUpdated": "2026-12-22T19:56+00:00",
   "sourceStrength": "High",
   "freshness": "Live mirror",
   "whatChanged": "USGS and NWS published data were mirrored into local JSON by GitHub Actions.",
@@ -19,69 +19,69 @@
   "events": [
     {
       "type": "Earthquake",
-      "region": "47 km W of Salamatof, Alaska",
+      "region": "39 km W of Adak, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "10 km WNW of The Geysers, CA",
+      "region": "39 km W of Adak, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "10 km WNW of The Geysers, CA",
+      "region": "5 km S of Salcha, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "10 km WNW of The Geysers, CA",
+      "region": "6 km WSW of Fontana, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "51 km WNW of Nikiski, Alaska",
+      "region": "16 km E of Ocotillo, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "12 km ESE of Whittier, Alaska",
+      "region": "40 km W of Augusta, Montana",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "40 km NE of Chase, Alaska",
+      "region": "3 km ENE of The Geysers, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "26 km W of Lowell Point, Alaska",
+      "region": "8 km E of Ridgecrest, CA",
       "severity": "Low"
     },
     {
-      "type": "Coastal Flood Advisory issued December 21 at 1:29PM PST until December 26 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
-      "region": "Malibu Coast; Los Angeles County Beaches",
-      "severity": "Minor"
+      "type": "Winter Storm Watch issued December 22 at 11:46AM PST until December 25 at 4:00AM PST by NWS Medford OR",
+      "region": "Western Siskiyou County; Central Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County",
+      "severity": "Severe"
     },
     {
-      "type": "Coastal Flood Advisory issued December 21 at 1:29PM PST until December 26 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
-      "region": "Ventura County Beaches",
-      "severity": "Minor"
-    },
-    {
-      "type": "Beach Hazards Statement issued December 21 at 1:29PM PST until December 22 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
-      "region": "Santa Barbara County Southwestern Coast; Santa Barbara County Southeastern Coast",
+      "type": "Cold Weather Advisory issued December 22 at 11:18AM PST until December 23 at 9:00AM PST by NWS San Diego CA",
+      "region": "San Bernardino and Riverside County Valleys-The Inland Empire",
       "severity": "Moderate"
     },
     {
-      "type": "High Surf Advisory issued December 21 at 1:29PM PST until December 22 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
-      "region": "Ventura County Beaches",
+      "type": "Coastal Flood Advisory issued December 22 at 11:18AM PST until December 23 at 12:00PM PST by NWS Eureka CA",
+      "region": "Coastal Mendocino",
       "severity": "Minor"
+    },
+    {
+      "type": "Coastal Flood Warning issued December 22 at 11:18AM PST until December 23 at 12:00PM PST by NWS Eureka CA",
+      "region": "Northern Coastal Humboldt",
+      "severity": "Severe"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-21T21:44+00:00",
-  "lastSuccessfulAt": "2026-12-21T21:44+00:00",
+  "lastAttemptedAt": "2026-12-22T19:56+00:00",
+  "lastSuccessfulAt": "2026-12-22T19:56+00:00",
   "sourceLimitations": [
     "Mirrors public USGS and NWS feeds; it is not a full supply-chain disruption model."
   ]
