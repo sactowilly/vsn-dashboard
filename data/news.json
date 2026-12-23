@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T19:57+00:00",
+  "lastUpdated": "2026-12-23T19:38+00:00",
   "sourceStrength": "Medium",
   "freshness": "Daily signal feed",
   "whatChanged": "Packaging news signal feed refreshed from public Google News RSS.",
@@ -14,11 +14,32 @@
   ],
   "stories": [
     {
-      "title": "Containerboard, boxboard prices remained flat in December - Packaging Dive",
+      "title": "Global Packaging Market Size & Forecast to 2031 - Smithers",
+      "source": "Smithers",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MRFZicGhfcGpQenQ2Q1cyU2VJN0pFNHctUmN1TktGMUwxMnUzVVVvbFJNdU9XaVpMWjUzY1lrSXdsaFNMQk9fU19HSmV2R2pubk8wMmlLa2ZFb2FSVTZrZkRVdHVwZ1NtcUJMb3NfZ1VhZU9s?oc=5",
+      "publishedAt": "2026-12-09T04:48+00:00",
+      "impact": "Low"
+    },
+    {
+      "title": "Smurfit Westrock, known for corrugated, invests in consumer packaging plant - Packaging Dive",
       "source": "Packaging Dive",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeWktYkFsQnYzbE5xN2ozUlVZQTlwV3ZSRWNxLVJ5N2x6elByMjV6cU1IMno2Z003a25XMFFNajV0VlhBekNjbWRGSUt0V2dzOTNZUjRyM01RUS1UODM0RjVkeklzNWlDc1VlODhLYTd1MDVOYjVZYm9xLWRqSDZrb09CX1ZwVWh6aHB1LXRvOWs3NDZldUZCY3FIT1VjQjE1ZUhROFNET1djQQ?oc=5",
-      "publishedAt": "2026-12-21T17:32+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQW41aC0xUGVhc0l1QW5ZMkF5NG5EZm5TYnBkcFdralJPZzREcHNULUp1RG5kTmF3ZnR2WWFkRkpBRE9fUzlDb0c5RlhWbHpycWRvZVl5elR0V01yVGM5SW1NNUpXZWd6cGR2akl4dDhlZGtaUC1jMGl1R01wNUc1WE5nRzg4N0Nvc1BfcnVoeF9CNEQxam12MlBzNGJFQV9xcGRYX0MtTzItT1lMbFZkb1VLRzFjckpJNVV5cVNKQWdjbVhC?oc=5",
+      "publishedAt": "2026-12-02T08:00+00:00",
       "impact": "Medium"
+    },
+    {
+      "title": "America\u2019s packaging giant is back in its box - The Economist",
+      "source": "The Economist",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTEhPd2pNcVM0NWlTc1dwc2dUR2lGVVcwMGdTOUdlNktKeUpHU2hiWThRQUVtUm12eXRkNks0NDFiX2M5NnJtYW80aVVkdElUSEFtY2xBOG5JdGVCZU9EcFhVbjFzUFpQS2ppR3Z5dlQzLXNZTDRJT1ZhTXZkVmJRaHlHMVZ3d2ZNRk5WZVpZd3VjMjg?oc=5",
+      "publishedAt": "2026-12-09T08:00+00:00",
+      "impact": "Low"
+    },
+    {
+      "title": "Hybrid Software Brings the Packaging Industry Back Home with Fusion 2027 - WhatTheyThink",
+      "source": "WhatTheyThink",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRC1rV1hNYldlZ2RiUXBGTEdjSEQ2amVnSnAzVzd0ckZKcFlPNXZQLTBSR3JDaDJabVh2Z2JXRUpjb0dhVHdzWDdaR0UzcFRNNU9VQjQ2dTZ4RU5WRmxLRjVQTmtyWnVyTmdZNmd1c2pMLVUyZFRLbUdDNFRZTmd1LXV4b3BfM1lSWWI4cWY2NkhxYXhkMDhZbXU1eVJPN0g3Y3pjTw?oc=5",
+      "publishedAt": "2026-12-11T05:40+00:00",
+      "impact": "Low"
     },
     {
       "title": "Five packaging innovations that could transform the industry - Packaging Gateway",
@@ -28,17 +49,10 @@
       "impact": "Low"
     },
     {
-      "title": "IonKraft Raises \u20ac9 Million to Make Plastic Packaging Easier to Recycle - ESG Today",
-      "source": "ESG Today",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMm16dEx6M1dyQWE0SkVBYVdQOWl2WXpwNFRYLVdiZUV5MktVQTVlWl90WDhYN1ZTa3lpNkhET1g4VmlpRHJKNHVucVVsRjhNR3h3MXlORFdyUnB0Tmhycld6VlVqeTRDRUM1NmU5YWxqZ3YtWGVyNGozOWRQR0lIUUJ4NnZ5RG5aanF6TXpvdGdWaFZBYlFMMmJNRkg?oc=5",
-      "publishedAt": "2026-12-15T14:57+00:00",
-      "impact": "High"
-    },
-    {
-      "title": "Hybrid Software Brings the Packaging Industry Back Home with Fusion 2027 - WhatTheyThink",
-      "source": "WhatTheyThink",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRC1rV1hNYldlZ2RiUXBGTEdjSEQ2amVnSnAzVzd0ckZKcFlPNXZQLTBSR3JDaDJabVh2Z2JXRUpjb0dhVHdzWDdaR0UzcFRNNU9VQjQ2dTZ4RU5WRmxLRjVQTmtyWnVyTmdZNmd1c2pMLVUyZFRLbUdDNFRZTmd1LXV4b3BfM1lSWWI4cWY2NkhxYXhkMDhZbXU1eVJPN0g3Y3pjTw?oc=5",
-      "publishedAt": "2026-12-11T05:40+00:00",
+      "title": "Chattanooga based M&M Industries to merge with Norton Packaging - WTVC",
+      "source": "WTVC",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGtTMC1LV0VVdll6dFVTbE5UYTJrMXp1bklQdy1kTW5OS2ttUXptaTdSUHNxeWl0aXU1OGdfWFJwRE5QUFlVR3psVFJkRTBXSlBJQk1UTW15ZVpXZlFkc0xVSlBLNDg0VExnbDNkVmdQbzlhMkdMN3MzWlp5dlg5LUVaaVN3dDNqSllocmY3WEpXS0oxRmlFRXpremNnMTQ?oc=5",
+      "publishedAt": "2026-12-11T08:00+00:00",
       "impact": "Low"
     },
     {
@@ -49,31 +63,17 @@
       "impact": "Medium"
     },
     {
-      "title": "Chattanooga based M&M Industries to merge with Norton Packaging - WTVC",
-      "source": "WTVC",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGtTMC1LV0VVdll6dFVTbE5UYTJrMXp1bklQdy1kTW5OS2ttUXptaTdSUHNxeWl0aXU1OGdfWFJwRE5QUFlVR3psVFJkRTBXSlBJQk1UTW15ZVpXZlFkc0xVSlBLNDg0VExnbDNkVmdQbzlhMkdMN3MzWlp5dlg5LUVaaVN3dDNqSllocmY3WEpXS0oxRmlFRXpremNnMTQ?oc=5",
-      "publishedAt": "2026-12-11T08:00+00:00",
-      "impact": "Low"
-    },
-    {
-      "title": "Pail makers Norton Packaging, M&M Industries to merge - Plastics News",
-      "source": "Plastics News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNG8wRG82UGt1Szg4OC1rVzFPQWpKOGVoYzEwaW0wVUVFRmJrV0I0WjMxclIyZktEd0xyX2w5SkZESkVQeVdQSVdRbnRYbEg5ak1vYk1nNUkxcXh0TjhxdkoxNjVTU1pKY3M5Q1hNbXRwSHZScVNoVVJfWm9vd1d6NU9KRVpDNnRDOEpBTFR6VjBkWl96a3BaSWZXNkhsdzU3cS1GV00zcnJxblN5c3BRVzVFYS1HZw?oc=5",
-      "publishedAt": "2026-12-11T08:00+00:00",
-      "impact": "Low"
-    },
-    {
-      "title": "Australia launches paper-based packaging industry body - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUkM4TEg0UFVJVWIwZnQyNXVIa2lGNHZIQ1lHbU1aOHlLS1BEc3h4YXh2WkNYR2NnOENJU2YyMHNNMFg3U1Y3MDBrLXJESHNwSnpWVXNWeTFUdzgtUENFLUUtWTF0eXNCU3kwbXlTWVZEOXNGOUpKWjQ5LWVPNGtfbllFaktaQVZlbkNKeXhfSQ?oc=5",
-      "publishedAt": "2026-11-25T08:00+00:00",
-      "impact": "Low"
+      "title": "IonKraft Raises \u20ac9 Million to Make Plastic Packaging Easier to Recycle - ESG Today",
+      "source": "ESG Today",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMm16dEx6M1dyQWE0SkVBYVdQOWl2WXpwNFRYLVdiZUV5MktVQTVlWl90WDhYN1ZTa3lpNkhET1g4VmlpRHJKNHVucVVsRjhNR3h3MXlORFdyUnB0Tmhycld6VlVqeTRDRUM1NmU5YWxqZ3YtWGVyNGozOWRQR0lIUUJ4NnZ5RG5aanF6TXpvdGdWaFZBYlFMMmJNRkg?oc=5",
+      "publishedAt": "2026-12-15T14:57+00:00",
+      "impact": "High"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-22T19:57+00:00",
-  "lastSuccessfulAt": "2026-12-22T19:57+00:00",
+  "lastAttemptedAt": "2026-12-23T19:38+00:00",
+  "lastSuccessfulAt": "2026-12-23T19:38+00:00",
   "sourceLimitations": [
     "Public Google News RSS results are a signal feed, not a complete industry news database.",
     "Headlines are not manually verified before publication to this dashboard."
