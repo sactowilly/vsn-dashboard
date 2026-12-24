@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T19:38+00:00",
+  "lastUpdated": "2026-12-24T19:34+00:00",
   "sourceStrength": "High",
   "freshness": "Live mirror",
   "whatChanged": "USGS and NWS published data were mirrored into local JSON by GitHub Actions.",
@@ -19,69 +19,69 @@
   "events": [
     {
       "type": "Earthquake",
-      "region": "8 km SSW of Idyllwild, CA",
+      "region": "113 km ENE of Ouzinkie, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "1 km SSW of Brawley, CA",
+      "region": "35 km NW of Petersville, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "95 km NNW of Karluk, Alaska",
+      "region": "4 km WNW of The Geysers, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "128 km S of McCarthy, Alaska",
+      "region": "9 km WSW of Manhattan Beach, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "19 km NNE of Bella Vista, CA",
+      "region": "3 km WSW of P\u0101hala, Hawaii",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "1 km WSW of Brawley, CA",
+      "region": "4 km WNW of The Geysers, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "9 km SSW of P\u0101hala, Hawaii",
+      "region": "11 km NW of The Geysers, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "11 km ENE of Coso Junction, CA",
+      "region": "55 km NE of Pedro Bay, Alaska",
       "severity": "Low"
     },
     {
-      "type": "Flood Advisory issued December 23 at 10:54AM PST until December 24 at 9:30PM PST by NWS Sacramento CA",
-      "region": "Sacramento, CA; San Joaquin, CA; Solano, CA; Yolo, CA",
-      "severity": "Minor"
+      "type": "Winter Weather Advisory issued December 24 at 11:26AM PST until December 27 at 1:00AM PST by NWS Las Vegas NV",
+      "region": "Eastern Sierra Slopes of Inyo County",
+      "severity": "Moderate"
     },
     {
-      "type": "Winter Storm Warning issued December 23 at 10:44AM PST until December 25 at 1:00AM PST by NWS Eureka CA",
-      "region": "Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity",
+      "type": "Winter Storm Warning issued December 24 at 11:00AM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
+      "region": "Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft",
       "severity": "Severe"
     },
     {
-      "type": "Winter Storm Watch issued December 23 at 10:31AM PST until December 27 at 4:00AM PST by NWS Reno NV",
-      "region": "Mono",
+      "type": "Winter Storm Warning issued December 24 at 11:00AM PST until December 27 at 10:00AM PST by NWS Sacramento CA",
+      "region": "Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-5000 ft Including Interstate 80; Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft; Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft",
       "severity": "Severe"
     },
     {
-      "type": "Winter Storm Watch issued December 23 at 10:31AM PST until December 27 at 4:00AM PST by NWS Reno NV",
-      "region": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-      "severity": "Severe"
+      "type": "Winter Weather Advisory issued December 24 at 10:54AM PST until December 25 at 10:00AM PST by NWS Reno NV",
+      "region": "Lassen-Eastern Plumas-Eastern Sierra Counties",
+      "severity": "Moderate"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-23T19:38+00:00",
-  "lastSuccessfulAt": "2026-12-23T19:38+00:00",
+  "lastAttemptedAt": "2026-12-24T19:34+00:00",
+  "lastSuccessfulAt": "2026-12-24T19:34+00:00",
   "sourceLimitations": [
     "Mirrors public USGS and NWS feeds; it is not a full supply-chain disruption model."
   ]
