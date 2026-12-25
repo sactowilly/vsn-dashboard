@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T19:34+00:00",
+  "lastUpdated": "2026-12-25T19:22+00:00",
   "sourceStrength": "Medium",
   "freshness": "Daily signal feed",
   "whatChanged": "Packaging news signal feed refreshed from public Google News RSS.",
@@ -28,17 +28,10 @@
       "impact": "Low"
     },
     {
-      "title": "Containerboard, boxboard prices remained flat in December - Packaging Dive",
+      "title": "2026 packaging trends by the numbers - Packaging Dive",
       "source": "Packaging Dive",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeWktYkFsQnYzbE5xN2ozUlVZQTlwV3ZSRWNxLVJ5N2x6elByMjV6cU1IMno2Z003a25XMFFNajV0VlhBekNjbWRGSUt0V2dzOTNZUjRyM01RUS1UODM0RjVkeklzNWlDc1VlODhLYTd1MDVOYjVZYm9xLWRqSDZrb09CX1ZwVWh6aHB1LXRvOWs3NDZldUZCY3FIT1VjQjE1ZUhROFNET1djQQ?oc=5",
-      "publishedAt": "2026-12-21T17:32+00:00",
-      "impact": "Medium"
-    },
-    {
-      "title": "A little Christmas wish for the packaging industry - Sustainable Packaging News",
-      "source": "Sustainable Packaging News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yNXllZTR3dDg1LU52U2QwbGwxMVpFREg1MTJtTGpoUU43YXJvRGhrQlRTU21mNHVKT1dYUVpLYkQzeEN5OWZhMzdDZ2x5d1NjbVRTcFJR0gFgQVVfeXFMTTNMQWtJOS1QXy1vb3pxS0FnNkRsdkxKQVZ6RDBfZjV2MDdCa19GdDVXanVXUzdVSjJyYldxcFZjTnJlc29kc2dBbWRyNENzUlJZMmJCdnBQR0dTUklGMENS?oc=5",
-      "publishedAt": "2026-12-22T11:57+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0hEd1M0N1dkRnlpNVRoNEtVcmlIVG9uZi1xSm80RmNGQXFpQUxiYWtnR1NhT3lVd01YeXBIYzRtaDJkOUxMMUxsOTVxX1YtaTZuakEyOGREbmhLMzJRUWtOYUNWQ0JGYmJuR2FnNnFIQUhUS2QyMzNCb0JwaFdodEhnbTFHWmZTN281aEJ0Y0x5M3FPTFpmYWM3SGQ?oc=5",
+      "publishedAt": "2026-12-23T16:55+00:00",
       "impact": "Low"
     },
     {
@@ -49,10 +42,17 @@
       "impact": "Medium"
     },
     {
-      "title": "What lies ahead for the global packaging industry? - Packaging Gateway",
+      "title": "A little Christmas wish for the packaging industry - Sustainable Packaging News",
+      "source": "Sustainable Packaging News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yNXllZTR3dDg1LU52U2QwbGwxMVpFREg1MTJtTGpoUU43YXJvRGhrQlRTU21mNHVKT1dYUVpLYkQzeEN5OWZhMzdDZ2x5d1NjbVRTcFJR0gFgQVVfeXFMTTNMQWtJOS1QXy1vb3pxS0FnNkRsdkxKQVZ6RDBfZjV2MDdCa19GdDVXanVXUzdVSjJyYldxcFZjTnJlc29kc2dBbWRyNENzUlJZMmJCdnBQR0dTUklGMENS?oc=5",
+      "publishedAt": "2026-12-22T11:57+00:00",
+      "impact": "Low"
+    },
+    {
+      "title": "Five packaging innovations that could transform the industry - Packaging Gateway",
       "source": "Packaging Gateway",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcGcyMTBTZVN0SUlFRUtiM2I0bXFaLWZXTHBMb1lnMndrNm9xQkRpNkY4TER1VEhYRTUxekY3VzJTSjFOSVJzeFdoQnhfMVJiZmg3RE1HM2VXMW9RRFNvYURJdUlMZ0pfWmFUWlVUU0dPbHQ4VDRfRlB1S25CT0pHTUhfRVZmUlF6ZVhtbll6RVh1Y3BOY01rbw?oc=5",
-      "publishedAt": "2026-12-18T04:41+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLU5WR2xDTThsNVc5VE9lMmhpU2pTdHVBNkFfMkVBYjBzcVRjeThXZzdaWTNHUWNoeHBHS1FZTTR6YVFBODV5RnJid0tzaG4zMm14NWVGZDB5ZWRmY3c4ZkduQ2xCalRjUGJrc1dfYU15SjVsTENPeUZkS1BOeTduNTZqdFJsSkpQSVh6ckdRSmJmdlRTeFVLU2pBT3hCTlk5MXRRYkk3Zw?oc=5",
+      "publishedAt": "2026-12-14T00:43+00:00",
       "impact": "Low"
     },
     {
@@ -72,8 +72,8 @@
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-24T19:34+00:00",
-  "lastSuccessfulAt": "2026-12-24T19:34+00:00",
+  "lastAttemptedAt": "2026-12-25T19:22+00:00",
+  "lastSuccessfulAt": "2026-12-25T19:22+00:00",
   "sourceLimitations": [
     "Public Google News RSS results are a signal feed, not a complete industry news database.",
     "Headlines are not manually verified before publication to this dashboard."

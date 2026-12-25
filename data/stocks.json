@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T19:34+00:00",
+  "lastUpdated": "2026-12-25T19:22+00:00",
   "sourceStrength": "High",
   "freshness": "Daily",
   "whatChanged": "Market indices refreshed from FRED daily series.",
@@ -22,7 +22,7 @@
   ],
   "latest": {
     "sp500": 7378.44,
-    "dow": 50106.46,
+    "dow": 50539.15,
     "vix": 15.68
   },
   "series": [
@@ -101,8 +101,8 @@
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-24T19:34+00:00",
-  "lastSuccessfulAt": "2026-12-24T19:34+00:00",
+  "lastAttemptedAt": "2026-12-25T19:22+00:00",
+  "lastSuccessfulAt": "2026-12-25T19:22+00:00",
   "sourceLimitations": [
     "FRED market series can lag live market quotes and should be treated as daily context, not intraday trading data."
   ]
