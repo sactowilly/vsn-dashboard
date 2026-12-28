@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T19:22+00:00",
+  "lastUpdated": "2026-12-28T23:25+00:00",
   "sourceStrength": "High",
   "freshness": "Daily",
   "sourceLinks": [
@@ -12,18 +12,6 @@
     "This file is refreshed by GitHub Actions using the FRED API."
   ],
   "series": [
-    {
-      "date": "2026-12-11",
-      "value": 4.14
-    },
-    {
-      "date": "2026-12-12",
-      "value": 4.14
-    },
-    {
-      "date": "2026-12-13",
-      "value": 4.14
-    },
     {
       "date": "2026-12-14",
       "value": 4.14
@@ -59,12 +47,24 @@
     {
       "date": "2026-12-22",
       "value": 4.14
+    },
+    {
+      "date": "2026-12-23",
+      "value": 4.14
+    },
+    {
+      "date": "2026-12-24",
+      "value": 4.14
+    },
+    {
+      "date": "2026-12-25",
+      "value": 4.14
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-25T19:22+00:00",
-  "lastSuccessfulAt": "2026-12-25T19:22+00:00",
+  "lastAttemptedAt": "2026-12-28T23:25+00:00",
+  "lastSuccessfulAt": "2026-12-28T23:25+00:00",
   "sourceLimitations": [
     "Daily federal funds data may publish with a short FRED lag."
   ]

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T19:22+00:00",
+  "lastUpdated": "2026-12-28T23:25+00:00",
   "sourceStrength": "High",
   "freshness": "Live mirror",
   "whatChanged": "USGS and NWS published data were mirrored into local JSON by GitHub Actions.",
@@ -19,69 +19,69 @@
   "events": [
     {
       "type": "Earthquake",
-      "region": "8 km WNW of Cobb, CA",
+      "region": "2 km SE of East Richmond Heights, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "71 km WNW of Tyonek, Alaska",
+      "region": "26 km NNW of Karluk, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "1 km ESE of The Geysers, CA",
+      "region": "13 km ESE of Alum Rock, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "6 km WNW of Cobb, CA",
+      "region": "79 km S of McCarthy, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "9 km E of P\u0101hala, Hawaii",
+      "region": "31 km WNW of Susitna, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "3 km ENE of San Ramon, CA",
+      "region": "10 km SSW of The Geysers, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "65 km N of Chickaloon, Alaska",
+      "region": "12 km WNW of Ocotillo, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "10 km SSW of Ridgemark, CA",
+      "region": "14 km N of Port Alsworth, Alaska",
       "severity": "Low"
     },
     {
-      "type": "Winter Storm Warning issued December 25 at 10:10AM PST until December 26 at 10:00PM PST by NWS Reno NV",
-      "region": "Lassen-Eastern Plumas-Eastern Sierra Counties",
-      "severity": "Severe"
+      "type": "Avalanche Watch issued December 28 at 3:20PM PST by NWS Reno NV",
+      "region": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
+      "severity": "Unknown"
     },
     {
-      "type": "Winter Weather Advisory issued December 25 at 10:10AM PST until December 26 at 10:00PM PST by NWS Reno NV",
-      "region": "Mono",
+      "type": "Wind Advisory issued December 28 at 3:03PM PST until December 28 at 5:00PM PST by NWS Medford OR",
+      "region": "Northeast Siskiyou and Northwest Modoc Counties",
       "severity": "Moderate"
     },
     {
-      "type": "Winter Storm Warning issued December 25 at 10:10AM PST until December 26 at 10:00PM PST by NWS Reno NV",
-      "region": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-      "severity": "Severe"
+      "type": "Wind Advisory issued December 28 at 3:03PM PST until December 28 at 5:00PM PST by NWS Medford OR",
+      "region": "Modoc County; Northern and Eastern Klamath County and Western Lake County; Central and Eastern Lake County",
+      "severity": "Moderate"
     },
     {
-      "type": "Winter Storm Warning issued December 25 at 10:05AM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
-      "region": "Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft",
+      "type": "High Wind Warning issued December 28 at 3:03PM PST until December 30 at 7:00AM PST by NWS Medford OR",
+      "region": "Central Siskiyou County",
       "severity": "Severe"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-25T19:22+00:00",
-  "lastSuccessfulAt": "2026-12-25T19:22+00:00",
+  "lastAttemptedAt": "2026-12-28T23:25+00:00",
+  "lastSuccessfulAt": "2026-12-28T23:25+00:00",
   "sourceLimitations": [
     "Mirrors public USGS and NWS feeds; it is not a full supply-chain disruption model."
   ]
