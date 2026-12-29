@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T23:25+00:00",
+  "lastUpdated": "2026-12-29T20:51+00:00",
   "sourceStrength": "High",
   "freshness": "Live mirror",
   "whatChanged": "USGS and NWS published data were mirrored into local JSON by GitHub Actions.",
@@ -19,69 +19,69 @@
   "events": [
     {
       "type": "Earthquake",
-      "region": "2 km SE of East Richmond Heights, CA",
+      "region": "16 km E of Skwentna, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "26 km NNW of Karluk, Alaska",
+      "region": "11 km E of Lopez Point, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "13 km ESE of Alum Rock, CA",
+      "region": "59 km WSW of Nanwalek, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "79 km S of McCarthy, Alaska",
+      "region": "37 km WNW of Susitna, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "31 km WNW of Susitna, Alaska",
+      "region": "1 km SW of Cholame, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "10 km SSW of The Geysers, CA",
+      "region": "37 km SSE of Nelchina, Alaska",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "12 km WNW of Ocotillo, CA",
+      "region": "11 km NNW of Hollister, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "14 km N of Port Alsworth, Alaska",
+      "region": "7 km N of Moreno Valley, CA",
       "severity": "Low"
     },
     {
-      "type": "Avalanche Watch issued December 28 at 3:20PM PST by NWS Reno NV",
-      "region": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-      "severity": "Unknown"
+      "type": "Flood Advisory issued December 29 at 12:43PM PST until December 29 at 3:45PM PST by NWS San Francisco CA",
+      "region": "Marin, CA; Napa, CA; Sonoma, CA",
+      "severity": "Minor"
     },
     {
-      "type": "Wind Advisory issued December 28 at 3:03PM PST until December 28 at 5:00PM PST by NWS Medford OR",
-      "region": "Northeast Siskiyou and Northwest Modoc Counties",
-      "severity": "Moderate"
+      "type": "Flood Watch issued December 29 at 12:40PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "region": "Coastal Mendocino; Northwestern Interior Mendocino; Northeastern Interior Mendocino; Southwestern Interior Mendocino; Southeastern Interior Mendocino",
+      "severity": "Severe"
     },
     {
-      "type": "Wind Advisory issued December 28 at 3:03PM PST until December 28 at 5:00PM PST by NWS Medford OR",
-      "region": "Modoc County; Northern and Eastern Klamath County and Western Lake County; Central and Eastern Lake County",
-      "severity": "Moderate"
+      "type": "Flood Watch issued December 29 at 12:40PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+      "region": "Northern Lake; Western Lake; Southwestern Lake; Eastern Lake",
+      "severity": "Severe"
     },
     {
-      "type": "High Wind Warning issued December 28 at 3:03PM PST until December 30 at 7:00AM PST by NWS Medford OR",
-      "region": "Central Siskiyou County",
+      "type": "Flood Watch issued December 29 at 12:40PM PST until December 30 at 4:00PM PST by NWS Eureka CA",
+      "region": "Southwestern Humboldt; Northeastern Interior Humboldt; Southeastern Interior Humboldt",
       "severity": "Severe"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-28T23:25+00:00",
-  "lastSuccessfulAt": "2026-12-28T23:25+00:00",
+  "lastAttemptedAt": "2026-12-29T20:51+00:00",
+  "lastSuccessfulAt": "2026-12-29T20:51+00:00",
   "sourceLimitations": [
     "Mirrors public USGS and NWS feeds; it is not a full supply-chain disruption model."
   ]

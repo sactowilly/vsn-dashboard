@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T23:25+00:00",
+  "lastUpdated": "2026-12-29T20:51+00:00",
   "sourceStrength": "High",
   "freshness": "Monthly",
   "sourceLinks": [
@@ -90,8 +90,8 @@
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-28T23:25+00:00",
-  "lastSuccessfulAt": "2026-12-28T23:25+00:00",
+  "lastAttemptedAt": "2026-12-29T20:51+00:00",
+  "lastSuccessfulAt": "2026-12-29T20:51+00:00",
   "sourceLimitations": [
     "Monthly BLS/FRED series can lag the current operating week."
   ]
