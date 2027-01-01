@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T20:51+00:00",
+  "lastUpdated": "2027-01-01T20:55+00:00",
   "sourceStrength": "Medium",
   "freshness": "Daily signal feed",
   "whatChanged": "Packaging news signal feed refreshed from public Google News RSS.",
@@ -21,6 +21,13 @@
       "impact": "Low"
     },
     {
+      "title": "Zacks Industry Outlook Highlights Packaging Corporation of America and AptarGroup - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzF4M2VSMVE5UTNWSHFzN2hfSUV1aFFWU2JNMHZwbl9wMW05eW9MbDRETmpmdFFnc0twbUdXZ09ZLTBEY0tZWGNSRFNjQVVEYV9KOFE5MDhvWlFHcEYyMTNHNmZINVZoLVVMM1JGRmlEaTU0d2VGVzRCSHZRNXVmbjZJNUtSUTlEQ1Z2clVtaDNQWXFodE1IVEJ0S2RsR2J2Q1dUS1BIek9NUE43?oc=5",
+      "publishedAt": "2026-12-23T08:00+00:00",
+      "impact": "Low"
+    },
+    {
       "title": "2026 packaging trends by the numbers - Packaging Dive",
       "source": "Packaging Dive",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0hEd1M0N1dkRnlpNVRoNEtVcmlIVG9uZi1xSm80RmNGQXFpQUxiYWtnR1NhT3lVd01YeXBIYzRtaDJkOUxMMUxsOTVxX1YtaTZuakEyOGREbmhLMzJRUWtOYUNWQ0JGYmJuR2FnNnFIQUhUS2QyMzNCb0JwaFdodEhnbTFHWmZTN281aEJ0Y0x5M3FPTFpmYWM3SGQ?oc=5",
@@ -28,10 +35,31 @@
       "impact": "Low"
     },
     {
-      "title": "Zacks Industry Outlook Highlights Packaging Corporation of America and AptarGroup - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzF4M2VSMVE5UTNWSHFzN2hfSUV1aFFWU2JNMHZwbl9wMW05eW9MbDRETmpmdFFnc0twbUdXZ09ZLTBEY0tZWGNSRFNjQVVEYV9KOFE5MDhvWlFHcEYyMTNHNmZINVZoLVVMM1JGRmlEaTU0d2VGVzRCSHZRNXVmbjZJNUtSUTlEQ1Z2clVtaDNQWXFodE1IVEJ0S2RsR2J2Q1dUS1BIek9NUE43?oc=5",
-      "publishedAt": "2026-12-23T07:07+00:00",
+      "title": "Investors Back Trioworld\u2019s Move to Thinner Plastic Packaging - Environment+Energy Leader",
+      "source": "Environment+Energy Leader",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLU56VGFDcTBHSlRlZmJsVS1DVHFIUUUzY2xncG0wdXdJSUVJYW8wZkZhRVdNbkVqMkVfMmppSTV2emtidzhNX3ZheHVjTkRHc3N4eThlR3dFaGJwMkJia0ZxSl9tQTZUSTVfUmFTelhhU01RVmYwZU1NRXE0V3p3UTh5Tk1lY3ZkY0RvZmoxZVI4ZmdvbkxiUUFiMmtibV91aEtHb00yVzc2dVZOcXlwUkdGWmg?oc=5",
+      "publishedAt": "2026-12-30T21:00+00:00",
+      "impact": "Low"
+    },
+    {
+      "title": "Plastic waste rules could leave businesses and consumers with high costs and little progress - CalMatters",
+      "source": "CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmFzdk9NcHJqbnFtTGs2ZXRoN3lsci1peUdrUXhQSl9sdGFSQkVMSEpsU1ljSExoeU5mU2R2MWttWUFsdDlacFdvenhGQW5FTzNEMkYtX0JCX05lOVZKNFJzcWhZU0pHaWJNVE44WGtRaTh4VjNGbmJMNVV2dXplY2U1ZWljanpkVVhGN2tR?oc=5",
+      "publishedAt": "2026-12-21T08:00+00:00",
+      "impact": "Low"
+    },
+    {
+      "title": "IonKraft Raises \u20ac9 Million to Make Plastic Packaging Easier to Recycle - ESG Today",
+      "source": "ESG Today",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMm16dEx6M1dyQWE0SkVBYVdQOWl2WXpwNFRYLVdiZUV5MktVQTVlWl90WDhYN1ZTa3lpNkhET1g4VmlpRHJKNHVucVVsRjhNR3h3MXlORFdyUnB0Tmhycld6VlVqeTRDRUM1NmU5YWxqZ3YtWGVyNGozOWRQR0lIUUJ4NnZ5RG5aanF6TXpvdGdWaFZBYlFMMmJNRkg?oc=5",
+      "publishedAt": "2026-12-15T08:00+00:00",
+      "impact": "High"
+    },
+    {
+      "title": "What lies ahead for the global packaging industry? - Packaging Gateway",
+      "source": "Packaging Gateway",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcGcyMTBTZVN0SUlFRUtiM2I0bXFaLWZXTHBMb1lnMndrNm9xQkRpNkY4TER1VEhYRTUxekY3VzJTSjFOSVJzeFdoQnhfMVJiZmg3RE1HM2VXMW9RRFNvYURJdUlMZ0pfWmFUWlVUU0dPbHQ4VDRfRlB1S25CT0pHTUhfRVZmUlF6ZVhtbll6RVh1Y3BOY01rbw?oc=5",
+      "publishedAt": "2026-12-18T04:41+00:00",
       "impact": "Low"
     },
     {
@@ -40,40 +68,12 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yNXllZTR3dDg1LU52U2QwbGwxMVpFREg1MTJtTGpoUU43YXJvRGhrQlRTU21mNHVKT1dYUVpLYkQzeEN5OWZhMzdDZ2x5d1NjbVRTcFJR0gFgQVVfeXFMTTNMQWtJOS1QXy1vb3pxS0FnNkRsdkxKQVZ6RDBfZjV2MDdCa19GdDVXanVXUzdVSjJyYldxcFZjTnJlc29kc2dBbWRyNENzUlJZMmJCdnBQR0dTUklGMENS?oc=5",
       "publishedAt": "2026-12-22T11:57+00:00",
       "impact": "Low"
-    },
-    {
-      "title": "Five packaging innovations that could transform the industry - Packaging Gateway",
-      "source": "Packaging Gateway",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLU5WR2xDTThsNVc5VE9lMmhpU2pTdHVBNkFfMkVBYjBzcVRjeThXZzdaWTNHUWNoeHBHS1FZTTR6YVFBODV5RnJid0tzaG4zMm14NWVGZDB5ZWRmY3c4ZkduQ2xCalRjUGJrc1dfYU15SjVsTENPeUZkS1BOeTduNTZqdFJsSkpQSVh6ckdRSmJmdlRTeFVLU2pBT3hCTlk5MXRRYkk3Zw?oc=5",
-      "publishedAt": "2026-12-14T00:43+00:00",
-      "impact": "Low"
-    },
-    {
-      "title": "Packaging Insights reviews 2026: PPWR, California EPR, market pressures & innovations - Packaging Insights",
-      "source": "Packaging Insights",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlU1VDhURnM0TngtOVlOMHIxQTEyT2x1bFozMHpxMXU4UFVyZ1E3eGpHRDh3aXd5WGFSbWRLaFE2RExKY0VoTFhkaXRtd3hHWUFiR01nbUR6UlpxbFJOM01MTkdIdUZBWFkzR0dnelNjS1ItNGlHem9nbm5UR2x2X3ZjVGxPZDl3c2c?oc=5",
-      "publishedAt": "2026-12-21T15:30+00:00",
-      "impact": "Medium"
-    },
-    {
-      "title": "Hybrid Software Brings the Packaging Industry Back Home with Fusion 2027 - WhatTheyThink",
-      "source": "WhatTheyThink",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRC1rV1hNYldlZ2RiUXBGTEdjSEQ2amVnSnAzVzd0ckZKcFlPNXZQLTBSR3JDaDJabVh2Z2JXRUpjb0dhVHdzWDdaR0UzcFRNNU9VQjQ2dTZ4RU5WRmxLRjVQTmtyWnVyTmdZNmd1c2pMLVUyZFRLbUdDNFRZTmd1LXV4b3BfM1lSWWI4cWY2NkhxYXhkMDhZbXU1eVJPN0g3Y3pjTw?oc=5",
-      "publishedAt": "2026-12-11T05:40+00:00",
-      "impact": "Low"
-    },
-    {
-      "title": "Pail makers Norton Packaging, M&M Industries to merge - Plastics News",
-      "source": "Plastics News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNG8wRG82UGt1Szg4OC1rVzFPQWpKOGVoYzEwaW0wVUVFRmJrV0I0WjMxclIyZktEd0xyX2w5SkZESkVQeVdQSVdRbnRYbEg5ak1vYk1nNUkxcXh0TjhxdkoxNjVTU1pKY3M5Q1hNbXRwSHZScVNoVVJfWm9vd1d6NU9KRVpDNnRDOEpBTFR6VjBkWl96a3BaSWZXNkhsdzU3cS1GV00zcnJxblN5c3BRVzVFYS1HZw?oc=5",
-      "publishedAt": "2026-12-11T08:00+00:00",
-      "impact": "Low"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-29T20:51+00:00",
-  "lastSuccessfulAt": "2026-12-29T20:51+00:00",
+  "lastAttemptedAt": "2027-01-01T20:55+00:00",
+  "lastSuccessfulAt": "2027-01-01T20:55+00:00",
   "sourceLimitations": [
     "Public Google News RSS results are a signal feed, not a complete industry news database.",
     "Headlines are not manually verified before publication to this dashboard."

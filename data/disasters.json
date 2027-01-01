@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T20:51+00:00",
+  "lastUpdated": "2027-01-01T20:55+00:00",
   "sourceStrength": "High",
   "freshness": "Live mirror",
   "whatChanged": "USGS and NWS published data were mirrored into local JSON by GitHub Actions.",
@@ -19,69 +19,69 @@
   "events": [
     {
       "type": "Earthquake",
-      "region": "16 km E of Skwentna, Alaska",
+      "region": "15 km SW of Searles Valley, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "11 km E of Lopez Point, CA",
+      "region": "8 km NW of The Geysers, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "59 km WSW of Nanwalek, Alaska",
+      "region": "18 km NW of Parkfield, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "37 km WNW of Susitna, Alaska",
+      "region": "2 km SW of Anderson Springs, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "1 km SW of Cholame, CA",
+      "region": "117 km SSE of Pangai, Tonga",
+      "severity": "High"
+    },
+    {
+      "type": "Earthquake",
+      "region": "9 km NE of Yucaipa, CA",
       "severity": "Low"
     },
     {
       "type": "Earthquake",
-      "region": "37 km SSE of Nelchina, Alaska",
-      "severity": "Low"
+      "region": "64 km NNE of Punta Cana, Dominican Republic",
+      "severity": "Medium"
     },
     {
       "type": "Earthquake",
-      "region": "11 km NNW of Hollister, CA",
+      "region": "5 km NNW of The Geysers, CA",
       "severity": "Low"
     },
     {
-      "type": "Earthquake",
-      "region": "7 km N of Moreno Valley, CA",
-      "severity": "Low"
+      "type": "Winter Weather Advisory issued January 1 at 12:52PM PST until January 1 at 10:00PM PST by NWS Las Vegas NV",
+      "region": "Owens Valley North",
+      "severity": "Moderate"
     },
     {
-      "type": "Flood Advisory issued December 29 at 12:43PM PST until December 29 at 3:45PM PST by NWS San Francisco CA",
-      "region": "Marin, CA; Napa, CA; Sonoma, CA",
-      "severity": "Minor"
-    },
-    {
-      "type": "Flood Watch issued December 29 at 12:40PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
-      "region": "Coastal Mendocino; Northwestern Interior Mendocino; Northeastern Interior Mendocino; Southwestern Interior Mendocino; Southeastern Interior Mendocino",
+      "type": "Winter Storm Warning issued January 1 at 12:52PM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "region": "White Mountains of Inyo County",
       "severity": "Severe"
     },
     {
-      "type": "Flood Watch issued December 29 at 12:40PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
-      "region": "Northern Lake; Western Lake; Southwestern Lake; Eastern Lake",
+      "type": "Winter Storm Warning issued January 1 at 12:52PM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "region": "Eastern Sierra Slopes of Inyo County",
       "severity": "Severe"
     },
     {
-      "type": "Flood Watch issued December 29 at 12:40PM PST until December 30 at 4:00PM PST by NWS Eureka CA",
-      "region": "Southwestern Humboldt; Northeastern Interior Humboldt; Southeastern Interior Humboldt",
+      "type": "Flash Flood Warning issued January 1 at 12:51PM PST until January 1 at 3:15PM PST by NWS San Diego CA",
+      "region": "Orange, CA; Riverside, CA; San Diego, CA",
       "severity": "Severe"
     }
   ],
   "sourceType": "automated",
   "refreshStatus": "success",
-  "lastAttemptedAt": "2026-12-29T20:51+00:00",
-  "lastSuccessfulAt": "2026-12-29T20:51+00:00",
+  "lastAttemptedAt": "2027-01-01T20:55+00:00",
+  "lastSuccessfulAt": "2027-01-01T20:55+00:00",
   "sourceLimitations": [
     "Mirrors public USGS and NWS feeds; it is not a full supply-chain disruption model."
   ]
